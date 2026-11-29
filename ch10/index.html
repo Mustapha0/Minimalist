@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Locality · Core Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 10, title: "Locality", minutes: 4, next: null };
+
+const BEATS = [
+  K.intro('intro', 'Chapter 10', 'Locality',
+    'How far can a wh-phrase travel in a single step?',
+    '*What did you ask who saw?'),
+  K.points('cyc', 'Successive cyclicity', 'Wh-movement goes step by step', [
+    'Wh-movement proceeds from the specifier of one CP to the specifier of the next.',
+    { t: 'Evidence comes from dialectal English, Scottish Gaelic and Spanish.', e: 'What all did you get for Christmas?' },
+    'Agree sees no further than the specifier of the next lowest CP.',
+    'An embedded C may optionally bear a strong [uwh*]; both ideas are part of UG.',
+  ]),
+  K.tree('stop', 'A stop at the edge',
+    K.N('CP', [
+      K.TRI('DP', 'which city', { id: 'wh' }),
+      K.N('C′', [K.W('C [uwh*]', 'that', { id: 'C' }), K.N('TP', [K.W('DP', 'Philip'), K.N('T′', [K.W('T', 'would'), K.N('VP', [K.W('V', 'invade'), K.TR('DP', 'which city', 'twh')])])])]),
+    ], { id: 'top' }),
+    [
+      { t: 'An embedded C may optionally bear [uwh*].', hl: ['C'] },
+      { t: 'The wh-phrase moves to the specifier of the embedded CP.', hl: ['wh'], arr: ['w'] },
+      { t: 'There it stays visible: matching reaches the specifier of an embedded phase.' },
+      { t: 'A higher C can match it from there; anything deeper is out of reach.' },
+    ],
+    [{ id: 'w', from: 'twh', to: 'wh', kind: 'abar' }]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-pic', q: 'What does the Phase Impenetrability Constraint say?',
+    o: ['Feature checking reaches no further than the specifier of an embedded phase', 'Wh-phrases may never leave their clause', 'Every C must bear [uwh*]'], a: 0,
+    yes: 'Right: matching can see the specifier of an embedded phase, but nothing deeper.',
+    w: ['Wh-movement does cross clauses, stopping in intermediate specifiers.', 'Only an embedded C may optionally bear it.'],
+  }]),
+  K.points('island', 'Islands', 'Islands for wh-movement', [
+    'The PIC rules out movement from inside a phase that is too deep.',
+    { t: 'Wh-islands: a wh-phrase cannot leave a CP with another wh-phrase.', e: '*What did you ask who saw?' },
+    { t: 'DP islands: a wh-phrase cannot leave a complement clause inside a DP.', e: '*Which city do you believe the claim that Philip would invade?' },
+    'Subject and adjunct islands need one more condition: a phase must be in a θ-position.',
+  ]),
+  K.table('ltab', 'Phenomena and explanations', 'Phenomenon and explanation', [
+    { h: 'Phenomenon', w: 3.4 }, { h: 'Explanation', w: 4.6 },
+  ], [
+    ['Successive cyclicity of wh-movement', 'PIC and optional [uwh*] on C'],
+    ['DP islands and wh-islands', 'the PIC'],
+    ['Subject and adjunct islands', 'a phase must be in a θ-position for Agree'],
+    ['*Who seemed (that) had poisoned Jason?', 'Improper Movement Restriction: only wh-features are visible in the specifier of CP'],
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-theta', q: 'Which facts need the extra condition that a phase be in a θ-position?',
+    o: ['Wh-islands', 'Subject islands and adjunct islands', 'The successive cyclicity of wh-movement'], a: 1,
+    yes: 'Right: the PIC alone covers DP and wh-islands; subject and adjunct islands need the extra condition.',
+    w: ['Wh-islands follow from the PIC alone.', 'Successive cyclicity follows from the PIC and optional [uwh*].'],
+  }]),
+  K.summary('wrap', [
+    'Wh-movement is successive-cyclic: specifier of one CP to the next, helped by optional [uwh*].',
+    'The PIC: feature checking reaches no further than an embedded phase’s specifier; this rules out wh- and DP islands.',
+    'Subject and adjunct islands add a condition: a phase must be in a θ-position. The book calls these stipulations.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-isl', q: 'Which of these is a wh-island violation?',
+      o: ['Who did Medea poison?', '*Medea seemed that has poisoned Jason', '*What did you ask who saw?'], a: 2,
+      yes: 'Right: what cannot leave a CP that already has a wh-phrase, who.',
+      w: ['That is an ordinary, grammatical wh-question.', 'That is a different problem: raising out of a finite CP.'] },
+    { id: 'p-imp', q: 'What does the Improper Movement Restriction say?',
+      o: ['Wh-movement may never cross a CP', 'Only wh-features are visible in the specifier of CP', 'Raising verbs cannot take a CP'], a: 1,
+      yes: 'Right: it stops a wh-phrase from moving on as if it were a subject, as in *Who seemed (that) had poisoned Jason?',
+      w: ['Wh-movement does cross CPs, one specifier at a time.', 'The restriction is about which features are visible in the specifier of CP.'] },
+  ], true),
+  K.finish(),
+];
+
+K.boot(BEATS);
+</script>
+</body>
+</html>

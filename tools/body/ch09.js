@@ -1,0 +1,66 @@
+const BEATS = [
+  K.intro('intro', 'Chapter 9', 'Wh-movement',
+    'What moves in a question, and what makes it move?',
+    'Who did Medea poison?'),
+  K.points('wh', 'Wh-questions', 'What drives wh-movement', [
+    'Wh-movement is driven by a strong wh-feature on C.',
+    { t: 'Wh-words carry a wh-feature plus a category and a meaning.', e: 'who [wh, D, human]   where [wh, P, locational]' },
+    'Yes/no questions also have a wh-expression: a null Op[wh] in the specifier of CP.',
+    { t: 'In subject wh-questions T needs no move to C.', e: 'Who ate the cake? / Who did Medea poison?' },
+  ]),
+  K.tree('who', 'Who moves to CP',
+    K.N('CP', [
+      K.W('DP', 'who', { id: 'wh' }),
+      K.N('C′', [K.W('C', 'did', { id: 'C' }), K.N('TP', [K.W('DP', 'Medea'), K.N('T′', [K.TR('T', 'did', 'tT'), K.N('VP', [K.W('V', 'poison'), K.TR('DP', 'who', 'twh')])])])]),
+    ], { id: 'top' }),
+    [
+      { t: 'C carries a strong wh-feature: it needs a wh-phrase nearby.', hl: ['C'] },
+      { t: 'Who starts out as the object of poison.', hl: ['twh'] },
+      { t: 'It moves to the specifier of CP, which checks the strong feature.', hl: ['wh'], arr: ['w'] },
+      { t: 'T also moves to C, so did comes before the subject: Who did Medea poison?', hl: ['C'], arr: ['inv'] },
+    ],
+    [{ id: 'w', from: 'twh', to: 'wh', kind: 'abar' }, { id: 'inv', from: 'tT', to: 'C', kind: 'head' }]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-trig', q: 'What triggers wh-movement in the chapter’s analysis?',
+    o: ['The EPP feature of T', 'A strong wh-feature on C', 'A weak wh-feature on C'], a: 1,
+    yes: 'Right: strong wh on C pulls the wh-phrase into the specifier of CP.',
+    w: ['EPP drives subjects into the specifier of TP, not wh-phrases into CP.', 'A weak feature gives wh-in situ: the wh-phrase stays where it is.'],
+  }]),
+  K.points('multi', 'Beyond one wh-word', 'Several wh-words, and none that move', [
+    'In multiple wh-questions only one wh-phrase needs to move.',
+    'Superiority: the locality condition on Agree applies to wh-matching.',
+    { t: 'Wh-in situ: C has a weak [uwh], so the wh-phrase stays put.', e: 'Medea saw who?' },
+    'Cross-clausal wh-movement stops in the intermediate specifier of CP.',
+  ]),
+  K.table('wtab', 'Phenomena and explanations', 'Phenomenon and explanation', [
+    { h: 'Phenomenon', w: 3 }, { h: 'Explanation', w: 5 },
+  ], [
+    ['One wh-word', 'it moves to the specifier of CP, triggered by strong wh on C'],
+    ['Yes/no questions', 'a null Op[wh] merges in the specifier of CP'],
+    ['Subject wh-questions', 'T’s clause-type feature can take [wh] as value: no T-to-C'],
+    ['Superiority', 'the locality condition on Agree applies to wh-matching'],
+    ['Wh-in situ languages', 'a weak [uwh] feature on C'],
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-insitu', q: 'What does the chapter propose for languages with generalized wh-in situ?',
+    o: ['A strong [uwh] on C', 'A null Op[wh] in every clause', 'A weak [uwh] feature on C'], a: 2,
+    yes: 'Right: with a weak feature nothing forces the wh-phrase to move.',
+    w: ['A strong feature is exactly what forces movement.', 'Null Op[wh] is the analysis of yes/no questions.'],
+  }]),
+  K.summary('wrap', [
+    'Wh-movement is driven by a strong wh-feature on C; yes/no questions use a null Op[wh].',
+    'Subject wh-questions need no T-to-C movement; superiority follows from locality of Agree.',
+    'Cross-clausal movement stops in the intermediate specifier of CP; weak [uwh] gives wh-in situ.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-subj', q: 'Which of these is a subject wh-question, with no inversion?',
+      o: ['Who did Medea poison?', 'Who ate the cake?', 'Did Medea poison who?'], a: 1,
+      yes: 'Right: who is the subject, so T does not need to move to C.',
+      w: ['Here who is the object, and did has moved to C.', 'The book stars this string.'] },
+    { id: 'p-sup', q: 'In a multiple wh-question, which wh-phrase moves, according to the chapter?',
+      o: ['Both of them must move', 'Only one needs to, and locality of Agree picks the closest', 'Neither can move'], a: 1,
+      yes: 'Right: only one needs to move, and superiority follows from the locality condition.',
+      w: ['The summary says only one wh-phrase needs to move to the specifier of CP.', 'Wh-phrases do move when C has a strong wh-feature.'] },
+  ], true),
+  K.finish(),
+];

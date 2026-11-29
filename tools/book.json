@@ -1,0 +1,76 @@
+{
+  "title": "Core Syntax",
+  "subtitle": "A minimalist approach",
+  "units": [
+    {
+      "title": "Foundations",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "Core Concepts",
+          "minutes": 4
+        },
+        {
+          "n": 2,
+          "title": "Morphosyntactic Features",
+          "minutes": 4
+        }
+      ]
+    },
+    {
+      "title": "Building structure",
+      "chapters": [
+        {
+          "n": 3,
+          "title": "Constituency and Theta Roles",
+          "minutes": 4
+        },
+        {
+          "n": 4,
+          "title": "Representing Phrase Structure",
+          "minutes": 4
+        }
+      ]
+    },
+    {
+      "title": "The clause and the noun phrase",
+      "chapters": [
+        {
+          "n": 5,
+          "title": "Functional Categories I: TP",
+          "minutes": 4
+        },
+        {
+          "n": 6,
+          "title": "Subjects and Objects",
+          "minutes": 4
+        },
+        {
+          "n": 7,
+          "title": "Functional Categories II: DP",
+          "minutes": 4
+        }
+      ]
+    },
+    {
+      "title": "Clauses and movement",
+      "chapters": [
+        {
+          "n": 8,
+          "title": "Functional Categories III: CP",
+          "minutes": 4
+        },
+        {
+          "n": 9,
+          "title": "Wh-movement",
+          "minutes": 4
+        },
+        {
+          "n": 10,
+          "title": "Locality",
+          "minutes": 4
+        }
+      ]
+    }
+  ]
+}

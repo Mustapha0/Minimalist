@@ -1,0 +1,3582 @@
+{
+ "ch01": {
+  "number": 1,
+  "title": "Core Concepts",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 1. Core Concepts.",
+      "min": 0,
+      "say": "Chapter 1. Core Concepts."
+     },
+     {
+      "mark": "sub",
+      "text": "What is a sentence, and what do speakers know when they know one?",
+      "min": 2.2,
+      "say": "What is a sentence, and what do speakers know when they know one?"
+     },
+     {
+      "mark": "ex",
+      "text": "For example: *The monkey is ate the banana",
+      "min": 4.2,
+      "say": "For example: starred The monkey is ate the banana"
+     }
+    ]
+   },
+   {
+    "id": "sent",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Three things that are easy to confuse.",
+      "min": 0,
+      "say": "Three things that are easy to confuse."
+     },
+     {
+      "mark": "p0",
+      "text": "An utterance is an actual use of a sentence: it can be heard or recorded.",
+      "min": 1.4,
+      "say": "An utterance is an actual use of a sentence: it can be heard or recorded."
+     },
+     {
+      "mark": "p1",
+      "text": "A sentence is an abstract, mental form that speakers of a language share.",
+      "min": 0,
+      "say": "A sentence is an abstract, mental form that speakers of a language share."
+     },
+     {
+      "mark": "p2",
+      "text": "A proposition is the part of meaning that can be true or false.",
+      "min": 0,
+      "say": "A proposition is the part of meaning that can be true or false."
+     },
+     {
+      "mark": "p3",
+      "text": "One sentence can express different propositions on different days.",
+      "min": 0,
+      "say": "One sentence can express different propositions on different days."
+     },
+     {
+      "mark": null,
+      "text": "For example: It’s rather hot, today (said on Sunday, then on Monday).",
+      "min": 0,
+      "say": "For example: It's rather hot, today (said on Sunday, then on Monday)."
+     }
+    ]
+   },
+   {
+    "id": "judge",
+    "kind": "sort",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Three kinds of unacceptable string.",
+      "min": 0,
+      "say": "Three kinds of unacceptable string."
+     },
+     {
+      "mark": "i0",
+      "text": "*The monkey is ate the banana. Goes under: Ungrammatical.",
+      "min": 1.6,
+      "say": "Starred The monkey is ate the banana. Goes under: Ungrammatical."
+     },
+     {
+      "mark": "i1",
+      "text": "*By is eaten monkey banana that the being. Goes under: Ungrammatical.",
+      "min": 0,
+      "say": "Starred By is eaten monkey banana that the being. Goes under: Ungrammatical."
+     },
+     {
+      "mark": "i2",
+      "text": "The amoeba coughed. Goes under: Odd meaning.",
+      "min": 0,
+      "say": "The amoeba coughed. Goes under: Odd meaning."
+     },
+     {
+      "mark": "i3",
+      "text": "I looked the number which you picked out … up. Goes under: Hard to parse.",
+      "min": 0,
+      "say": "I looked the number which you picked out . up. Goes under: Hard to parse."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Why is *The monkey is ate the banana starred?",
+      "min": 0,
+      "say": "Why is starred The monkey is ate the banana starred?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: It expresses a proposition that is false.",
+      "min": 0,
+      "say": "Option one: It expresses a proposition that is false."
+     },
+     {
+      "mark": null,
+      "text": "Option two: The word after is has the wrong form: it should be eating.",
+      "min": 0,
+      "say": "Option two: The word after is has the wrong form: it should be eating."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Look and up are too far apart to process.",
+      "min": 0,
+      "say": "Option three: Look and up are too far apart to process."
+     }
+    ]
+   },
+   {
+    "id": "tacit",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Tacit knowledge of language.",
+      "min": 0,
+      "say": "Tacit knowledge of language."
+     },
+     {
+      "mark": "p0",
+      "text": "Speakers have tacit knowledge of language: unconscious and partly innate.",
+      "min": 1.4,
+      "say": "Speakers have tacit knowledge of language: unconscious and partly innate."
+     },
+     {
+      "mark": "p1",
+      "text": "Chomsky calls it I-language; a linguist’s theory of it is also called a grammar.",
+      "min": 0,
+      "say": "Chomsky calls it I-language; a linguist's theory of it is also called a grammar."
+     },
+     {
+      "mark": "p2",
+      "text": "Nobody teaches one-year-olds about subjects or nouns, yet they build complex sentences.",
+      "min": 0,
+      "say": "Nobody teaches one-year-olds about subjects or nouns, yet they build complex sentences."
+     },
+     {
+      "mark": "p3",
+      "text": "Poverty of the Stimulus: what children hear is too poor to supply what they know.",
+      "min": 0,
+      "say": "Poverty of the Stimulus: what children hear is too poor to supply what they know."
+     }
+    ]
+   },
+   {
+    "id": "rules",
+    "kind": "table",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Making yes/no questions: three possible rules.",
+      "min": 0,
+      "say": "Making yes or no questions: three possible rules."
+     },
+     {
+      "mark": "r0",
+      "text": "1. Swap the first two words. Result: *Woman the who is singing is happy. Used? No.",
+      "min": 1.4,
+      "say": "1. Swap the first two words. Result: starred Woman the who is singing is happy. Used? No."
+     },
+     {
+      "mark": "r1",
+      "text": "2. Swap the first verbal element with the first noun phrase. Result: *Is the woman who singing is happy. Used? No.",
+      "min": 0,
+      "say": "2. Swap the first verbal element with the first noun phrase. Result: starred Is the woman who singing is happy. Used? No."
+     },
+     {
+      "mark": "r2",
+      "text": "3. Put the verbal element after the subject in front of it. Result: Is the woman who is singing happy?. Used? Yes.",
+      "min": 0,
+      "say": "3. Put the verbal element after the subject in front of it. Result: Is the woman who is singing happy? Used? Yes."
+     }
+    ]
+   },
+   {
+    "id": "ug",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Universal Grammar and recursion.",
+      "min": 0,
+      "say": "Universal Grammar and recursion."
+     },
+     {
+      "mark": "p0",
+      "text": "UG is what all I-languages share: principles that hold across languages.",
+      "min": 1.4,
+      "say": "U G is what all I-languages share: principles that hold across languages."
+     },
+     {
+      "mark": "p1",
+      "text": "Parameters are the few ways in which I-languages may differ.",
+      "min": 0,
+      "say": "Parameters are the few ways in which I-languages may differ."
+     },
+     {
+      "mark": "p2",
+      "text": "With few parameters, a child needs little input to fix them.",
+      "min": 0,
+      "say": "With few parameters, a child needs little input to fix them."
+     },
+     {
+      "mark": "p3",
+      "text": "A rule that reuses its own symbol is recursive, so sentences can keep growing.",
+      "min": 0,
+      "say": "A rule that reuses its own symbol is recursive, so sentences can keep growing."
+     },
+     {
+      "mark": null,
+      "text": "For example: S → You said that S.",
+      "min": 0,
+      "say": "For example: S rewrites as You said that S."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What does a Poverty of the Stimulus argument claim?",
+      "min": 0,
+      "say": "What does a Poverty of the Stimulus argument claim?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Parents carefully teach children the rule for questions.",
+      "min": 0,
+      "say": "Option one: Parents carefully teach children the rule for questions."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Children learn language from word lists alone.",
+      "min": 0,
+      "say": "Option two: Children learn language from word lists alone."
+     },
+     {
+      "mark": null,
+      "text": "Option three: The input is not rich enough to supply the knowledge children show.",
+      "min": 0,
+      "say": "Option three: The input is not rich enough to supply the knowledge children show."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "A sentence is an abstract form; utterances use it and propositions can be true or false.",
+      "min": 1.0,
+      "say": "A sentence is an abstract form; utterances use it and propositions can be true or false."
+     },
+     {
+      "mark": "w1",
+      "text": "Tacit knowledge, I-language, is unconscious, partly innate and assigns structure to strings.",
+      "min": 0,
+      "say": "Tacit knowledge, I-language, is unconscious, partly innate and assigns structure to strings."
+     },
+     {
+      "mark": "w2",
+      "text": "A theory of UG, with principles, parameters and recursion, should explain Poverty of the Stimulus facts.",
+      "min": 0,
+      "say": "A theory of U G, with principles, parameters and recursion, should explain Poverty of the Stimulus facts."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "Two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 1, Core Concepts. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 1, Core Concepts. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch02": {
+  "number": 2,
+  "title": "Morphosyntactic Features",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 2. Morphosyntactic Features.",
+      "min": 0,
+      "say": "Chapter 2. Morphosyntactic Features."
+     },
+     {
+      "mark": "sub",
+      "text": "What do agreement patterns tell us about the building blocks of syntax?",
+      "min": 2.2,
+      "say": "What do agreement patterns tell us about the building blocks of syntax?"
+     },
+     {
+      "mark": "ex",
+      "text": "For example: *The pigs grunts",
+      "min": 4.2,
+      "say": "For example: starred The pigs grunts"
+     }
+    ]
+   },
+   {
+    "id": "agree",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Agreement is not about word shapes.",
+      "min": 0,
+      "say": "Agreement is not about word shapes."
+     },
+     {
+      "mark": "p0",
+      "text": "The same pattern appears with completely different words.",
+      "min": 1.4,
+      "say": "The same pattern appears with completely different words."
+     },
+     {
+      "mark": null,
+      "text": "For example: The bear snuffles. / The bears snuffle. / *The bears snuffles.",
+      "min": 0,
+      "say": "For example: The bear snuffles., The bears snuffle., starred The bears snuffles."
+     },
+     {
+      "mark": "p1",
+      "text": "It also holds when the plural is a vowel change (man, men) or -ren (child, children).",
+      "min": 0,
+      "say": "It also holds when the plural is a vowel change (man, men) or -ren (child, children)."
+     },
+     {
+      "mark": "p2",
+      "text": "So agreement cannot relate word shapes: it relates something more abstract.",
+      "min": 0,
+      "say": "So agreement cannot relate word shapes: it relates something more abstract."
+     },
+     {
+      "mark": "p3",
+      "text": "That abstract property is a morphosyntactic feature, such as singular or plural.",
+      "min": 0,
+      "say": "That abstract property is a morphosyntactic feature, such as singular or plural."
+     }
+    ]
+   },
+   {
+    "id": "numtab",
+    "kind": "table",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Number: features and what they mean.",
+      "min": 0,
+      "say": "Number: features and what they mean."
+     },
+     {
+      "mark": "r0",
+      "text": "Singular. Features: [singular]. Reading: one entity.",
+      "min": 1.4,
+      "say": "Singular. Features: singular. Reading: one entity."
+     },
+     {
+      "mark": "r1",
+      "text": "Plural. Features: [plural]. Reading: a group of entities.",
+      "min": 0,
+      "say": "Plural. Features: plural. Reading: a group of entities."
+     },
+     {
+      "mark": "r2",
+      "text": "Dual (Arabic, Hopi). Features: [singular, plural]. Reading: a pair of entities.",
+      "min": 0,
+      "say": "Dual (Arabic, Hopi). Features: singular and plural. Reading: a pair of entities."
+     },
+     {
+      "mark": "r3",
+      "text": "Hopi dual example. Features: plural noun + singular verb. Reading: Those two men ran.",
+      "min": 0,
+      "say": "Hopi dual example. Features: plural noun plus singular verb. Reading: Those two men ran."
+     }
+    ]
+   },
+   {
+    "id": "system",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "How many number features do we need?.",
+      "min": 0,
+      "say": "How many number features do we need?"
+     },
+     {
+      "mark": "p0",
+      "text": "English could use [singular] and [plural], but why no word with both? *blurg",
+      "min": 1.4,
+      "say": "English could use singular and plural, but why no word with both? starred blurg"
+     },
+     {
+      "mark": "p1",
+      "text": "One feature, [plural], is simpler for English: no feature means singular.",
+      "min": 0,
+      "say": "One feature, plural, is simpler for English: no feature means singular."
+     },
+     {
+      "mark": "p2",
+      "text": "Arabic and Hopi have three numbers, which one feature cannot make.",
+      "min": 0,
+      "say": "Arabic and Hopi have three numbers, which one feature cannot make."
+     },
+     {
+      "mark": "p3",
+      "text": "A default rule adds [singular] to a noun that has no number feature.",
+      "min": 0,
+      "say": "A default rule adds singular to a noun that has no number feature."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What does the default rule (add [singular] to a noun with no number feature) achieve?",
+      "min": 0,
+      "say": "What does the default rule (add singular to a noun with no number feature) achieve?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: It lets English nouns be dual.",
+      "min": 0,
+      "say": "Option one: It lets English nouns be dual."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Two features yield three number categories, not four.",
+      "min": 0,
+      "say": "Option two: Two features yield three number categories, not four."
+     },
+     {
+      "mark": null,
+      "text": "Option three: It gives every noun both features.",
+      "min": 0,
+      "say": "Option three: It gives every noun both features."
+     }
+    ]
+   },
+   {
+    "id": "cats",
+    "kind": "table",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Evidence for the category features.",
+      "min": 0,
+      "say": "Evidence for the category features."
+     },
+     {
+      "mark": "r0",
+      "text": "Noun. Feature: [N]. Evidence from the book: takes plural -s: emotions, removals; but *emotioned, *emotioner.",
+      "min": 1.4,
+      "say": "Noun. Feature: N. Evidence from the book: takes plural -s: emotions, removals; but starred emotioned, starred emotioner."
+     },
+     {
+      "mark": "r1",
+      "text": "Verb. Feature: [V]. Evidence from the book: takes -ed: listened, destroyed; but *listenest.",
+      "min": 0,
+      "say": "Verb. Feature: V. Evidence from the book: takes -ed: listened, destroyed; but starred listenest."
+     },
+     {
+      "mark": "r2",
+      "text": "Adjective. Feature: [A]. Evidence from the book: many take -er and -est: shorter, shortest.",
+      "min": 0,
+      "say": "Adjective. Feature: A. Evidence from the book: many take -er and -est: shorter, shortest."
+     },
+     {
+      "mark": "r3",
+      "text": "Preposition. Feature: [P]. Evidence from the book: no such endings: *atter, *onned, *byest.",
+      "min": 0,
+      "say": "Preposition. Feature: P. Evidence from the book: no such endings: starred atter, starred onned, starred byest."
+     }
+    ]
+   },
+   {
+    "id": "interp",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Features link form and meaning.",
+      "min": 0,
+      "say": "Features link form and meaning."
+     },
+     {
+      "mark": "p0",
+      "text": "Interface rules map features to a pronounced form and to a meaning.",
+      "min": 1.4,
+      "say": "Interface rules map features to a pronounced form and to a meaning."
+     },
+     {
+      "mark": "p1",
+      "text": "Example: pronounce a [plural] noun as the stem plus s; read it as a group.",
+      "min": 0,
+      "say": "Example: pronounce a plural noun as the stem plus s; read it as a group."
+     },
+     {
+      "mark": "p2",
+      "text": "Interpretable features affect meaning: number, person and gender.",
+      "min": 0,
+      "say": "Interpretable features affect meaning: number, person and gender."
+     },
+     {
+      "mark": "p3",
+      "text": "Case ([nom], [acc]) is uninterpretable: it only regulates syntactic position.",
+      "min": 0,
+      "say": "Case (nom, acc) is uninterpretable: it only regulates syntactic position."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Which feature tells us nothing about meaning and only regulates syntactic position?",
+      "min": 0,
+      "say": "Which feature tells us nothing about meaning and only regulates syntactic position?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Nominative or accusative case.",
+      "min": 0,
+      "say": "Option one: Nominative or accusative case."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Number.",
+      "min": 0,
+      "say": "Option two: Number."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Person.",
+      "min": 0,
+      "say": "Option three: Person."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Agreement relates abstract features, not shapes: -s, vowel change and sheep all agree alike.",
+      "min": 1.0,
+      "say": "Agreement relates abstract features, not shapes: -s, vowel change and sheep all agree alike."
+     },
+     {
+      "mark": "w1",
+      "text": "Feature systems are judged by simplicity: two number features plus a default give three numbers.",
+      "min": 0,
+      "say": "Feature systems are judged by simplicity: two number features plus a default give three numbers."
+     },
+     {
+      "mark": "w2",
+      "text": "Features are motivated by form and meaning; interface rules map them to sound and meaning.",
+      "min": 0,
+      "say": "Features are motivated by form and meaning; interface rules map them to sound and meaning."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "Two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 2, Morphosyntactic Features. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 2, Morphosyntactic Features. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch03": {
+  "number": 3,
+  "title": "Constituency and Theta Roles",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 3. Constituency and Theta Roles.",
+      "min": 0,
+      "say": "Chapter 3. Constituency and Theta Roles."
+     },
+     {
+      "mark": "sub",
+      "text": "How do words group into constituents, and what do predicates need?",
+      "min": 2.2,
+      "say": "How do words group into constituents, and what do predicates need?"
+     },
+     {
+      "mark": "ex",
+      "text": "For example: That bottle of water might have cracked open",
+      "min": 4.2,
+      "say": "For example: That bottle of water might have cracked open"
+     }
+    ]
+   },
+   {
+    "id": "const",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Words group into constituents.",
+      "min": 0,
+      "say": "Words group into constituents."
+     },
+     {
+      "mark": "p0",
+      "text": "A constituent is a group of words with a certain internal coherence.",
+      "min": 1.4,
+      "say": "A constituent is a group of words with a certain internal coherence."
+     },
+     {
+      "mark": "p1",
+      "text": "Replacement: one word can stand in for the whole group.",
+      "min": 0,
+      "say": "Replacement: one word can stand in for the whole group."
+     },
+     {
+      "mark": null,
+      "text": "For example: That bottle of water might … → It might have cracked open..",
+      "min": 0,
+      "say": "For example: That bottle of water might . rewrites as It might have cracked open."
+     },
+     {
+      "mark": "p2",
+      "text": "Movement: only constituents can move.",
+      "min": 0,
+      "say": "Movement: only constituents can move."
+     },
+     {
+      "mark": null,
+      "text": "For example: Extremely frantically, Anson danced at Trade. / *Frantically at, ….",
+      "min": 0,
+      "say": "For example: Extremely frantically, Anson danced at Trade., starred Frantically at, ."
+     },
+     {
+      "mark": "p3",
+      "text": "A passed test is evidence, not proof; a failed test is inconclusive.",
+      "min": 0,
+      "say": "A passed test is evidence, not proof; a failed test is inconclusive."
+     }
+    ]
+   },
+   {
+    "id": "merge",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Merge builds constituents.",
+      "min": 0,
+      "say": "Merge builds constituents."
+     },
+     {
+      "mark": "p0",
+      "text": "Merge joins two syntactic objects into one new object with a label.",
+      "min": 1.4,
+      "say": "Merge joins two syntactic objects into one new object with a label."
+     },
+     {
+      "mark": "p1",
+      "text": "So structures are binary, and Merge can apply again and again.",
+      "min": 0,
+      "say": "So structures are binary, and Merge can apply again and again."
+     },
+     {
+      "mark": "p2",
+      "text": "Merge applies only to the root nodes of the objects it combines.",
+      "min": 0,
+      "say": "Merge applies only to the root nodes of the objects it combines."
+     },
+     {
+      "mark": "p3",
+      "text": "Merge does not fix word order; order is imposed separately.",
+      "min": 0,
+      "say": "Merge does not fix word order; order is imposed separately."
+     },
+     {
+      "mark": null,
+      "text": "For example: Harry collapsed. / *Collapsed Harry.",
+      "min": 0,
+      "say": "For example: Harry collapsed., starred Collapsed Harry."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Which statement about Merge matches the chapter?",
+      "min": 0,
+      "say": "Which statement about Merge matches the chapter?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: It can insert one constituent inside another.",
+      "min": 0,
+      "say": "Option one: It can insert one constituent inside another."
+     },
+     {
+      "mark": null,
+      "text": "Option two: It decides the linear order of the words.",
+      "min": 0,
+      "say": "Option two: It decides the linear order of the words."
+     },
+     {
+      "mark": null,
+      "text": "Option three: It joins two syntactic objects at their roots into a new one.",
+      "min": 0,
+      "say": "Option three: It joins two syntactic objects at their roots into a new one."
+     }
+    ]
+   },
+   {
+    "id": "kiss",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Checking under sisterhood.",
+      "min": 0,
+      "say": "Checking under sisterhood."
+     },
+     {
+      "mark": "s0",
+      "text": "The verb kiss carries a c-selectional feature [uN]: it needs a noun.",
+      "min": 3.0,
+      "say": "The verb kiss carries a c-selectional feature uninterpretable N: it needs a noun."
+     },
+     {
+      "mark": "s1",
+      "text": "Pigs has the category N, so Merge checks [uN]: the two are sisters.",
+      "min": 0,
+      "say": "Pigs has the category N, so Merge checks uninterpretable N: the two are sisters."
+     },
+     {
+      "mark": "s2",
+      "text": "The item that selects is the head, so it projects: the new node is V.",
+      "min": 0,
+      "say": "The item that selects is the head, so it projects: the new node is V."
+     },
+     {
+      "mark": "s3",
+      "text": "Kiss pigs behaves like a verb: I want to [kiss pigs]; *[Kiss pigs] is my happiest memory.",
+      "min": 0,
+      "say": "Kiss pigs behaves like a verb: I want to kiss pigs; starred Kiss pigs is my happiest memory."
+     }
+    ]
+   },
+   {
+    "id": "theta",
+    "kind": "table",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "How many theta roles does a predicate assign?.",
+      "min": 0,
+      "say": "How many theta roles does a predicate assign?"
+     },
+     {
+      "mark": "r0",
+      "text": "Zero-place. Roles: none. Example from the book: It rained. (the it adds no meaning).",
+      "min": 1.4,
+      "say": "Zero-place. Roles: none. Example from the book: It rained. (the it adds no meaning)."
+     },
+     {
+      "mark": "r1",
+      "text": "One-place, unergative. Roles: Agent. Example from the book: Alison ran..",
+      "min": 0,
+      "say": "One-place, unergative. Roles: Agent. Example from the book: Alison ran."
+     },
+     {
+      "mark": "r2",
+      "text": "One-place, unaccusative. Roles: Theme. Example from the book: Alison collapsed..",
+      "min": 0,
+      "say": "One-place, unaccusative. Roles: Theme. Example from the book: Alison collapsed."
+     },
+     {
+      "mark": "r3",
+      "text": "Two-place, transitive. Roles: Agent, Theme. Example from the book: Anson kicked the cat..",
+      "min": 0,
+      "say": "Two-place, transitive. Roles: Agent, Theme. Example from the book: Anson kicked the cat."
+     },
+     {
+      "mark": "r4",
+      "text": "Three-place, ditransitive. Roles: Agent, Theme, Goal. Example from the book: The butler sent the poison to Dinah..",
+      "min": 0,
+      "say": "Three-place, ditransitive. Roles: Agent, Theme, Goal. Example from the book: The butler sent the poison to Dinah."
+     }
+    ]
+   },
+   {
+    "id": "uniq",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Every role assigned, none assigned twice.",
+      "min": 0,
+      "say": "Every role assigned, none assigned twice."
+     },
+     {
+      "mark": "p0",
+      "text": "Each θ-role must be assigned to a constituent.",
+      "min": 1.4,
+      "say": "Each theta-role must be assigned to a constituent."
+     },
+     {
+      "mark": null,
+      "text": "For example: *Anson demonized   *Anson put a book.",
+      "min": 0,
+      "say": "For example: starred Anson demonized starred Anson put a book."
+     },
+     {
+      "mark": "p1",
+      "text": "No constituent can receive more than one θ-role.",
+      "min": 0,
+      "say": "No constituent can receive more than one theta-role."
+     },
+     {
+      "mark": null,
+      "text": "For example: *Dantes accused (cannot mean he accused himself).",
+      "min": 0,
+      "say": "For example: starred Dantes accused (cannot mean he accused himself)."
+     },
+     {
+      "mark": "p2",
+      "text": "This is the Unique θ Generalization; c-selectional features enforce it.",
+      "min": 0,
+      "say": "This is the Unique theta Generalization; c-selectional features enforce it."
+     },
+     {
+      "mark": "p3",
+      "text": "Not every constituent gets a role: only arguments do.",
+      "min": 0,
+      "say": "Not every constituent gets a role: only arguments do."
+     },
+     {
+      "mark": null,
+      "text": "For example: Anson demonized David every day..",
+      "min": 0,
+      "say": "For example: Anson demonized David every day."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Why is *Anson put a book ungrammatical?",
+      "min": 0,
+      "say": "Why is starred Anson put a book ungrammatical?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: A θ-role of put has nothing to be assigned to.",
+      "min": 0,
+      "say": "Option one: A theta-role of put has nothing to be assigned to."
+     },
+     {
+      "mark": null,
+      "text": "Option two: One constituent receives two θ-roles.",
+      "min": 0,
+      "say": "Option two: One constituent receives two theta-roles."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Every constituent must have a θ-role, and a book has none.",
+      "min": 0,
+      "say": "Option three: Every constituent must have a theta-role, and a book has none."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Words group into constituents, tested by replacement and movement; Merge builds them in binary steps.",
+      "min": 1.0,
+      "say": "Words group into constituents, tested by replacement and movement; Merge builds them in binary steps."
+     },
+     {
+      "mark": "w1",
+      "text": "The head is the item that selects: it projects, and its [uN]-type features are checked under sisterhood.",
+      "min": 0,
+      "say": "The head is the item that selects: it projects, and its uninterpretable N type features are checked under sisterhood."
+     },
+     {
+      "mark": "w2",
+      "text": "Predicates assign θ-roles: each must be assigned, and none is assigned twice.",
+      "min": 0,
+      "say": "Predicates assign theta-roles: each must be assigned, and none is assigned twice."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "Two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 3, Constituency and Theta Roles. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 3, Constituency and Theta Roles. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch04": {
+  "number": 4,
+  "title": "Representing Phrase Structure",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 4. Representing Phrase Structure.",
+      "min": 0,
+      "say": "Chapter 4. Representing Phrase Structure."
+     },
+     {
+      "mark": "sub",
+      "text": "Merge plus selection gives phrases a fixed shape: complements, specifiers and adjuncts.",
+      "min": 2.2,
+      "say": "Merge plus selection gives phrases a fixed shape: complements, specifiers and adjuncts."
+     },
+     {
+      "mark": "ex",
+      "text": "For example: *Myself shaved me",
+      "min": 4.2,
+      "say": "For example: starred Myself shaved me"
+     }
+    ]
+   },
+   {
+    "id": "xp",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "The shape of a phrase.",
+      "min": 0,
+      "say": "The shape of a phrase."
+     },
+     {
+      "mark": "s0",
+      "text": "A complement is the sister of the head X: its first Merge.",
+      "min": 3.0,
+      "say": "A complement is the sister of the head X: its first Merge."
+     },
+     {
+      "mark": "s1",
+      "text": "A specifier is the sister of X′: the outcome of a second Merge.",
+      "min": 0,
+      "say": "A specifier is the sister of X bar: the outcome of a second Merge."
+     },
+     {
+      "mark": "s2",
+      "text": "An adjunct is the sister of an XP; no selectional feature is checked.",
+      "min": 0,
+      "say": "An adjunct is the sister of an XP; no selectional feature is checked."
+     },
+     {
+      "mark": "s3",
+      "text": "Adding the adjunct does not change the level: the phrase stays XP.",
+      "min": 0,
+      "say": "Adding the adjunct does not change the level: the phrase stays XP."
+     }
+    ]
+   },
+   {
+    "id": "adj",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Adjuncts modify; they are not selected.",
+      "min": 0,
+      "say": "Adjuncts modify; they are not selected."
+     },
+     {
+      "mark": "p0",
+      "text": "Adjuncts get no θ-role: they place or modify the situation.",
+      "min": 1.4,
+      "say": "Adjuncts get no theta-role: they place or modify the situation."
+     },
+     {
+      "mark": null,
+      "text": "For example: Anson demonized David every day / at the club..",
+      "min": 0,
+      "say": "For example: Anson demonized David every day, at the club."
+     },
+     {
+      "mark": "p1",
+      "text": "Adjunct is a position, not a category: PPs and adverbs (almost constantly) can be adjuncts.",
+      "min": 0,
+      "say": "Adjunct is a position, not a category: P Ps and adverbs (almost constantly) can be adjuncts."
+     },
+     {
+      "mark": "p2",
+      "text": "An adjunct leaves the phrase’s distribution unchanged.",
+      "min": 0,
+      "say": "An adjunct leaves the phrase's distribution unchanged."
+     },
+     {
+      "mark": null,
+      "text": "For example: I burnt the letters (quickly)..",
+      "min": 0,
+      "say": "For example: I burnt the letters (quickly)."
+     },
+     {
+      "mark": "p3",
+      "text": "So adjuncts come in by Adjoin, which needs no trigger, not by Merge.",
+      "min": 0,
+      "say": "So adjuncts come in by Adjoin, which needs no trigger, not by Merge."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What marks an adjunct, compared with a complement?",
+      "min": 0,
+      "say": "What marks an adjunct, compared with a complement?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: It is the sister of an XP and checks no selectional feature.",
+      "min": 0,
+      "say": "Option one: It is the sister of an XP and checks no selectional feature."
+     },
+     {
+      "mark": null,
+      "text": "Option two: It is the sister of a lexical item.",
+      "min": 0,
+      "say": "Option two: It is the sister of a lexical item."
+     },
+     {
+      "mark": null,
+      "text": "Option three: It is the head of the phrase it joins.",
+      "min": 0,
+      "say": "Option three: It is the head of the phrase it joins."
+     }
+    ]
+   },
+   {
+    "id": "ccmd",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "C-command.",
+      "min": 0,
+      "say": "See command."
+     },
+     {
+      "mark": "s0",
+      "text": "A node c-commands its sister and everything contained in its sister.",
+      "min": 3.0,
+      "say": "A node see commands its sister and everything contained in its sister."
+     },
+     {
+      "mark": "s1",
+      "text": "The sister of myself is V′, which contains me: myself c-commands me.",
+      "min": 0,
+      "say": "The sister of myself is V bar, which contains me: myself see commands me."
+     },
+     {
+      "mark": "s2",
+      "text": "The sister of me is shaved: me does not c-command myself.",
+      "min": 0,
+      "say": "The sister of me is shaved: me does not see command myself."
+     },
+     {
+      "mark": "s3",
+      "text": "A reflexive needs a c-commanding antecedent: so *Myself shaved me.",
+      "min": 0,
+      "say": "A reflexive needs a see commanding antecedent: so starred Myself shaved me."
+     }
+    ]
+   },
+   {
+    "id": "ditr",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Layers inside the verb phrase.",
+      "min": 0,
+      "say": "Layers inside the verb phrase."
+     },
+     {
+      "mark": "p0",
+      "text": "Coordination suggests the object and Goal can form a constituent.",
+      "min": 1.4,
+      "say": "Coordination suggests the object and Goal can form a constituent."
+     },
+     {
+      "mark": null,
+      "text": "For example: Sam gave [the cloak to Lee] and [the magic chalice to Matthew]..",
+      "min": 0,
+      "say": "For example: Sam gave the cloak to Lee and the magic chalice to Matthew."
+     },
+     {
+      "mark": "p1",
+      "text": "A reflexive must be c-commanded by its antecedent.",
+      "min": 0,
+      "say": "A reflexive must be see commanded by its antecedent."
+     },
+     {
+      "mark": null,
+      "text": "For example: *Emily showed himself Benjamin / Emily showed Benjamin himself.",
+      "min": 0,
+      "say": "For example: starred Emily showed himself Benjamin, Emily showed Benjamin himself."
+     },
+     {
+      "mark": "p2",
+      "text": "Flat and simple adjunction structures predict the wrong c-command facts.",
+      "min": 0,
+      "say": "Flat and simple adjunction structures predict the wrong see command facts."
+     },
+     {
+      "mark": "p3",
+      "text": "The layered structure fits: little v takes a VP as its complement.",
+      "min": 0,
+      "say": "The layered structure fits: little v takes a V P as its complement."
+     }
+    ]
+   },
+   {
+    "id": "shell",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "A VP shell.",
+      "min": 0,
+      "say": "A V P shell."
+     },
+     {
+      "mark": "s0",
+      "text": "V first checks its [uP] feature by Merging the PP.",
+      "min": 3.0,
+      "say": "V first checks its uninterpretable P feature by Merging the P P."
+     },
+     {
+      "mark": "s1",
+      "text": "The NP, as specifier of V, checks the remaining [uN].",
+      "min": 0,
+      "say": "The N P, as specifier of V, checks the remaining uninterpretable N."
+     },
+     {
+      "mark": "s2",
+      "text": "Little v takes the whole VP: the Hierarchy of Projections, v > V.",
+      "min": 0,
+      "say": "Little v takes the whole V P: the Hierarchy of Projections, v over V."
+     },
+     {
+      "mark": "s3",
+      "text": "Show moves up to v, leaving a trace in angled brackets.",
+      "min": 0,
+      "say": "Show moves up to v, leaving a trace in angled brackets."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Why is the Reflexive Generalization stated with c-command and not precedence?",
+      "min": 0,
+      "say": "Why is the Reflexive Generalization stated with see command and not precedence?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Reflexives never follow their antecedents.",
+      "min": 0,
+      "say": "Option one: Reflexives never follow their antecedents."
+     },
+     {
+      "mark": null,
+      "text": "Option two: In *The man I saw shaved myself, I precedes myself but does not c-command it.",
+      "min": 0,
+      "say": "Option two: In starred The man I saw shaved myself, I precedes myself but does not see command it."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Objects always precede subjects.",
+      "min": 0,
+      "say": "Option three: Objects always precede subjects."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "A complement, specifier and adjunct are sisters of X, X′ and XP, in that order.",
+      "min": 1.0,
+      "say": "A complement, specifier and adjunct are sisters of X, X bar and XP, in that order."
+     },
+     {
+      "mark": "w1",
+      "text": "A node c-commands its sister and everything inside it; reflexives need a c-commanding antecedent.",
+      "min": 0,
+      "say": "A node see commands its sister and everything inside it; reflexives need a see commanding antecedent."
+     },
+     {
+      "mark": "w2",
+      "text": "Ditransitives have a layered VP shell: little v takes a VP, and the verb moves up to v.",
+      "min": 0,
+      "say": "Ditransitives have a layered V P shell: little v takes a V P, and the verb moves up to v."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "Two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 4, Representing Phrase Structure. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 4, Representing Phrase Structure. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch05": {
+  "number": 5,
+  "title": "Functional Categories I: TP",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 5. Functional Categories I: TP.",
+      "min": 0,
+      "say": "Chapter 5. Functional Categories I: T P."
+     },
+     {
+      "mark": "sub",
+      "text": "Is a sentence just a subject plus a VP, or does it have a head?",
+      "min": 2.2,
+      "say": "Is a sentence just a subject plus a V P, or does it have a head?"
+     },
+     {
+      "mark": "ex",
+      "text": "For example: Gilgamesh may seek Ishtar.",
+      "min": 4.2,
+      "say": "For example: Gilgamesh may seek Ishtar."
+     }
+    ]
+   },
+   {
+    "id": "headed",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Why a sentence has a head.",
+      "min": 0,
+      "say": "Why a sentence has a head."
+     },
+     {
+      "mark": "p0",
+      "text": "If Sentence were just Subject + VP, it would have no head and need a special rule.",
+      "min": 1.4,
+      "say": "If Sentence were just Subject plus V P, it would have no head and need a special rule."
+     },
+     {
+      "mark": "p1",
+      "text": "If T heads the sentence, it works like NP and PP: its properties project.",
+      "min": 0,
+      "say": "If T heads the sentence, it works like N P and P P: its properties project."
+     },
+     {
+      "mark": "p2",
+      "text": "Evidence: modals and emphatic do bear tense features.",
+      "min": 0,
+      "say": "Evidence: modals and emphatic do bear tense features."
+     },
+     {
+      "mark": null,
+      "text": "For example: Gilgamesh may seek Ishtar..",
+      "min": 0,
+      "say": "For example: Gilgamesh may seek Ishtar."
+     },
+     {
+      "mark": "p3",
+      "text": "The subject comes before them, so it moves to the specifier of TP.",
+      "min": 0,
+      "say": "The subject comes before them, so it moves to the specifier of T P."
+     }
+    ]
+   },
+   {
+    "id": "tp",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "The subject moves to TP.",
+      "min": 0,
+      "say": "The subject moves to T P."
+     },
+     {
+      "mark": "s0",
+      "text": "May is a modal: it bears the category feature T and heads the clause.",
+      "min": 3.0,
+      "say": "May is a modal: it bears the category feature T and heads the clause."
+     },
+     {
+      "mark": "s1",
+      "text": "The subject gets its θ-role from seek, inside vP.",
+      "min": 0,
+      "say": "The subject gets its theta-role from seek, inside little v P."
+     },
+     {
+      "mark": "s2",
+      "text": "It then moves to the specifier of TP, to the left of may.",
+      "min": 0,
+      "say": "It then moves to the specifier of T P, to the left of may."
+     }
+    ]
+   },
+   {
+    "id": "agree",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Checking tense, and strong features.",
+      "min": 0,
+      "say": "Checking tense, and strong features."
+     },
+     {
+      "mark": "p0",
+      "text": "Tense features are checked by Agree: one c-commands a matching one.",
+      "min": 1.4,
+      "say": "Tense features are checked by Agree: one see commands a matching one."
+     },
+     {
+      "mark": "p1",
+      "text": "A checked tense feature feeds the morphology, so tense shows on the verb.",
+      "min": 0,
+      "say": "A checked tense feature feeds the morphology, so tense shows on the verb."
+     },
+     {
+      "mark": "p2",
+      "text": "A strong feature must be local to the feature it checks.",
+      "min": 0,
+      "say": "A strong feature must be local to the feature it checks."
+     },
+     {
+      "mark": "p3",
+      "text": "Selectional features are always strong; weak features can use Agree at a distance.",
+      "min": 0,
+      "say": "Selectional features are always strong; weak features can use Agree at a distance."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What does the chapter say a strong feature requires?",
+      "min": 0,
+      "say": "What does the chapter say a strong feature requires?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: It is always checked at a distance by Agree.",
+      "min": 0,
+      "say": "Option one: It is always checked at a distance by Agree."
+     },
+     {
+      "mark": null,
+      "text": "Option two: It must be local to the feature it checks, which often triggers movement.",
+      "min": 0,
+      "say": "Option two: It must be local to the feature it checks, which often triggers movement."
+     },
+     {
+      "mark": null,
+      "text": "Option three: It can never move.",
+      "min": 0,
+      "say": "Option three: It can never move."
+     }
+    ]
+   },
+   {
+    "id": "aux",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Auxiliary to T.",
+      "min": 0,
+      "say": "Auxiliary to T."
+     },
+     {
+      "mark": "s0",
+      "text": "By the Hierarchy of Projections, T is above Neg, above Perf.",
+      "min": 3.0,
+      "say": "By the Hierarchy of Projections, T is above Neg, above Perf."
+     },
+     {
+      "mark": "s1",
+      "text": "The auxiliary is merged low, in Perf, below not.",
+      "min": 0,
+      "say": "The auxiliary is merged low, in Perf, below not."
+     },
+     {
+      "mark": "s2",
+      "text": "T’s strong feature needs a local match, so has raises over not.",
+      "min": 0,
+      "say": "T's strong feature needs a local match, so has raises over not."
+     },
+     {
+      "mark": "s3",
+      "text": "Result: Gilgamesh has not read the cuneiform tablets.",
+      "min": 0,
+      "say": "Result: Gilgamesh has not read the cuneiform tablets."
+     }
+    ]
+   },
+   {
+    "id": "hier",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "One hierarchy, different strengths.",
+      "min": 0,
+      "say": "One hierarchy, different strengths."
+     },
+     {
+      "mark": "p0",
+      "text": "Hierarchy of Projections: T > (Neg) > (Perf) > (Prog) > v > V.",
+      "min": 1.4,
+      "say": "Hierarchy of Projections: T over (Neg) over (Perf) over (Prog) over v over V."
+     },
+     {
+      "mark": "p1",
+      "text": "Auxiliaries raise over not; main verbs do not in English.",
+      "min": 0,
+      "say": "Auxiliaries raise over not; main verbs do not in English."
+     },
+     {
+      "mark": null,
+      "text": "For example: Gilgamesh has not been reading… / *Gilgamesh flew not the broomstick.",
+      "min": 0,
+      "say": "For example: Gilgamesh has not been reading., starred Gilgamesh flew not the broomstick."
+     },
+     {
+      "mark": "p2",
+      "text": "Do-support steps in instead, tied to a broken tense chain.",
+      "min": 0,
+      "say": "Do-support steps in instead, tied to a broken tense chain."
+     },
+     {
+      "mark": null,
+      "text": "For example: Gilgamesh didn’t fly the broomstick..",
+      "min": 0,
+      "say": "For example: Gilgamesh didn't fly the broomstick."
+     },
+     {
+      "mark": "p3",
+      "text": "Languages differ in feature strength, not in the hierarchy.",
+      "min": 0,
+      "say": "Languages differ in feature strength, not in the hierarchy."
+     },
+     {
+      "mark": null,
+      "text": "For example: French: Jean n’aime pas Marie..",
+      "min": 0,
+      "say": "For example: French: Jean n'aime pas Marie."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What does the chapter use to explain variation in the order of verbs, auxiliaries and negation?",
+      "min": 0,
+      "say": "What does the chapter use to explain variation in the order of verbs, auxiliaries and negation?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Each language has its own Hierarchy of Projections.",
+      "min": 0,
+      "say": "Option one: Each language has its own Hierarchy of Projections."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Different numbers of θ-roles.",
+      "min": 0,
+      "say": "Option two: Different numbers of theta-roles."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Different strength specifications on features.",
+      "min": 0,
+      "say": "Option three: Different strength specifications on features."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Sentences are TPs: T hosts tense, and modals and do show that T heads the clause.",
+      "min": 1.0,
+      "say": "Sentences are T Ps: T hosts tense, and modals and do show that T heads the clause."
+     },
+     {
+      "mark": "w1",
+      "text": "Tense is checked by Agree; strong features need local checking, which triggers Aux-to-T movement.",
+      "min": 0,
+      "say": "Tense is checked by Agree; strong features need local checking, which triggers Aux to T movement."
+     },
+     {
+      "mark": "w2",
+      "text": "The Hierarchy T > (Neg) > (Perf) > (Prog) > v > V is universal; strength differences explain variation.",
+      "min": 0,
+      "say": "The Hierarchy T over (Neg) over (Perf) over (Prog) over v over V is universal; strength differences explain variation."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "Two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 5, Functional Categories I: TP. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 5, Functional Categories I: T P. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch06": {
+  "number": 6,
+  "title": "Subjects and Objects",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 6. Subjects and Objects.",
+      "min": 0,
+      "say": "Chapter 6. Subjects and Objects."
+     },
+     {
+      "mark": "sub",
+      "text": "Why can a subject seem to sit in two places in one clause?",
+      "min": 2.2,
+      "say": "Why can a subject seem to sit in two places in one clause?"
+     },
+     {
+      "mark": "ex",
+      "text": "For example: The dragons had all eaten the pigs.",
+      "min": 4.2,
+      "say": "For example: The dragons had all eaten the pigs."
+     }
+    ]
+   },
+   {
+    "id": "two",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Two subject positions.",
+      "min": 0,
+      "say": "Two subject positions."
+     },
+     {
+      "mark": "p0",
+      "text": "Subjects are Merged in the specifier of little vP, where they get their θ-role.",
+      "min": 1.4,
+      "say": "Subjects are Merged in the specifier of little little v P, where they get their theta-role."
+     },
+     {
+      "mark": "p1",
+      "text": "A quantifier can be stranded behind the moved subject.",
+      "min": 0,
+      "say": "A quantifier can be stranded behind the moved subject."
+     },
+     {
+      "mark": null,
+      "text": "For example: The dragons had all eaten the pigs..",
+      "min": 0,
+      "say": "For example: The dragons had all eaten the pigs."
+     },
+     {
+      "mark": "p2",
+      "text": "An expletive can fill the higher position.",
+      "min": 0,
+      "say": "An expletive can fill the higher position."
+     },
+     {
+      "mark": null,
+      "text": "For example: There are many fish in the sea..",
+      "min": 0,
+      "say": "For example: There are many fish in the sea."
+     },
+     {
+      "mark": "p3",
+      "text": "One position is for the θ-role; the other is for case and the EPP.",
+      "min": 0,
+      "say": "One position is for the theta-role; the other is for case and the E P P."
+     }
+    ]
+   },
+   {
+    "id": "unacc",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Object to subject.",
+      "min": 0,
+      "say": "Object to subject."
+     },
+     {
+      "mark": "s0",
+      "text": "An unaccusative little v has no specifier and no [acc] feature.",
+      "min": 3.0,
+      "say": "An unaccusative little v has no specifier and no acc feature."
+     },
+     {
+      "mark": "s1",
+      "text": "The only argument, Gilgamesh, is Merged as the object of arrives.",
+      "min": 0,
+      "say": "The only argument, Gilgamesh, is Merged as the object of arrives."
+     },
+     {
+      "mark": "s2",
+      "text": "T’s EPP feature is strong and nothing intervenes, so the object moves.",
+      "min": 0,
+      "say": "T's E P P feature is strong and nothing intervenes, so the object moves."
+     },
+     {
+      "mark": "s3",
+      "text": "It checks EPP in the specifier of TP and receives [nom] from T.",
+      "min": 0,
+      "say": "It checks E P P in the specifier of T P and receives nom from T."
+     }
+    ]
+   },
+   {
+    "id": "case",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Why subjects usually move.",
+      "min": 0,
+      "say": "Why subjects usually move."
+     },
+     {
+      "mark": "p0",
+      "text": "T bears [nom] and little v bears [acc]: this fits the case of pronouns.",
+      "min": 1.4,
+      "say": "T bears nom and little v bears acc: this fits the case of pronouns."
+     },
+     {
+      "mark": "p1",
+      "text": "T’s EPP is a strong uninterpretable N feature, checked by the specifier of TP.",
+      "min": 0,
+      "say": "T's E P P is a strong uninterpretable N feature, checked by the specifier of T P."
+     },
+     {
+      "mark": "p2",
+      "text": "Locality of Matching: Agree fails if a matching feature intervenes.",
+      "min": 0,
+      "say": "Locality of Matching: Agree fails if a matching feature intervenes."
+     },
+     {
+      "mark": "p3",
+      "text": "A thematic subject intervenes, so the subject, not the object, normally moves.",
+      "min": 0,
+      "say": "A thematic subject intervenes, so the subject, not the object, normally moves."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What is special about the EPP feature compared with c-selectional features?",
+      "min": 0,
+      "say": "What is special about the E P P feature compared with c-selectional features?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: It is not tied to any θ-role: it is a purely formal feature.",
+      "min": 0,
+      "say": "Option one: It is not tied to any theta-role: it is a purely formal feature."
+     },
+     {
+      "mark": null,
+      "text": "Option two: It is a weak feature checked at a distance.",
+      "min": 0,
+      "say": "Option two: It is a weak feature checked at a distance."
+     },
+     {
+      "mark": null,
+      "text": "Option three: It assigns accusative case to the object.",
+      "min": 0,
+      "say": "Option three: It assigns accusative case to the object."
+     }
+    ]
+   },
+   {
+    "id": "pass",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Objects that move to subject position.",
+      "min": 0,
+      "say": "Objects that move to subject position."
+     },
+     {
+      "mark": "p0",
+      "text": "With no thematic subject, the object can move to the subject position.",
+      "min": 1.4,
+      "say": "With no thematic subject, the object can move to the subject position."
+     },
+     {
+      "mark": "p1",
+      "text": "Passives and unaccusatives show this.",
+      "min": 0,
+      "say": "Passives and unaccusatives show this."
+     },
+     {
+      "mark": null,
+      "text": "For example: Medea killed Jason. / Jason was killed (by Medea)..",
+      "min": 0,
+      "say": "For example: Medea killed Jason., Jason was killed (by Medea)."
+     },
+     {
+      "mark": "p2",
+      "text": "Pass is added to the hierarchy: T > Neg > Perf > Prog > Pass > v > V.",
+      "min": 0,
+      "say": "Pass is added to the hierarchy: T over Neg over Perf over Prog over Pass over v over V."
+     },
+     {
+      "mark": "p3",
+      "text": "Italian ne-cliticization and Hebrew possessor datives support the analysis.",
+      "min": 0,
+      "say": "Italian ne-cliticization and Hebrew possessor datives support the analysis."
+     }
+    ]
+   },
+   {
+    "id": "phen",
+    "kind": "table",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Phenomenon and explanation.",
+      "min": 0,
+      "say": "Phenomenon and explanation."
+     },
+     {
+      "mark": "r0",
+      "text": "Floating quantifiers. Explanation: stranded after movement from the specifier of vP to the specifier of TP.",
+      "min": 1.4,
+      "say": "Floating quantifiers. Explanation: stranded after movement from the specifier of little v P to the specifier of T P."
+     },
+     {
+      "mark": "r1",
+      "text": "Expletive constructions. Explanation: EPP checked by the expletive, [nom] by the subject left in place.",
+      "min": 0,
+      "say": "Expletive constructions. Explanation: E P P checked by the expletive, nom by the subject left in place."
+     },
+     {
+      "mark": "r2",
+      "text": "Case on pronouns. Explanation: [nom] on T, [acc] on v, EPP and Locality of Matching.",
+      "min": 0,
+      "say": "Case on pronouns. Explanation: nom on T, acc on v, E P P and Locality of Matching."
+     },
+     {
+      "mark": "r3",
+      "text": "(One type of) VSO. Explanation: weak EPP on T, with the verb raising.",
+      "min": 0,
+      "say": "(One type of) V S O. Explanation: weak E P P on T, with the verb raising."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "In There are many fish in the sea, what checks the EPP feature?",
+      "min": 0,
+      "say": "In There are many fish in the sea, what checks the E P P feature?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: The subject many fish, which stays in place.",
+      "min": 0,
+      "say": "Option one: The subject many fish, which stays in place."
+     },
+     {
+      "mark": null,
+      "text": "Option two: The expletive there.",
+      "min": 0,
+      "say": "Option two: The expletive there."
+     },
+     {
+      "mark": null,
+      "text": "Option three: The Pass head.",
+      "min": 0,
+      "say": "Option three: The Pass head."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "There are two subject positions: the specifier of vP for the θ-role, the specifier of TP for case and EPP.",
+      "min": 1.0,
+      "say": "There are two subject positions: the specifier of little v P for the theta-role, the specifier of T P for case and E P P."
+     },
+     {
+      "mark": "w1",
+      "text": "EPP, [nom] on T, [acc] on v and Locality of Matching decide which phrase moves and how it is cased.",
+      "min": 0,
+      "say": "E P P, nom on T, acc on v and Locality of Matching decide which phrase moves and how it is cased."
+     },
+     {
+      "mark": "w2",
+      "text": "Without a thematic subject, objects of unaccusatives and passives move; EPP strength can vary.",
+      "min": 0,
+      "say": "Without a thematic subject, objects of unaccusatives and passives move; E P P strength can vary."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "Two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 6, Subjects and Objects. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 6, Subjects and Objects. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch07": {
+  "number": 7,
+  "title": "Functional Categories II: DP",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 7. Functional Categories II: DP.",
+      "min": 0,
+      "say": "Chapter 7. Functional Categories II: D P."
+     },
+     {
+      "mark": "sub",
+      "text": "Does a noun phrase have a head, the way a clause does?",
+      "min": 2.2,
+      "say": "Does a noun phrase have a head, the way a clause does?"
+     },
+     {
+      "mark": "ex",
+      "text": "For example: The therapist’s analysis of Morticia",
+      "min": 4.2,
+      "say": "For example: The therapist's analysis of Morticia"
+     }
+    ]
+   },
+   {
+    "id": "dhead",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Noun phrases are headed by D.",
+      "min": 0,
+      "say": "Noun phrases are headed by D."
+     },
+     {
+      "mark": "p0",
+      "text": "Clauses are headed by T; noun phrases are headed by a D, not by N.",
+      "min": 1.4,
+      "say": "Clauses are headed by T; noun phrases are headed by a D, not by N."
+     },
+     {
+      "mark": "p1",
+      "text": "Ds are in complementary distribution: only one can appear.",
+      "min": 0,
+      "say": "Ds are in complementary distribution: only one can appear."
+     },
+     {
+      "mark": null,
+      "text": "For example: *The this man   *Some those letters.",
+      "min": 0,
+      "say": "For example: starred The this man starred Some those letters."
+     },
+     {
+      "mark": "p2",
+      "text": "The Hierarchy of Projections extends to the nominal domain, so one D fits.",
+      "min": 0,
+      "say": "The Hierarchy of Projections extends to the nominal domain, so one D fits."
+     },
+     {
+      "mark": "p3",
+      "text": "Even a DP with no visible determiner has a null D.",
+      "min": 0,
+      "say": "Even a D P with no visible determiner has a null D."
+     }
+    ]
+   },
+   {
+    "id": "roles",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Arguments inside a DP.",
+      "min": 0,
+      "say": "Arguments inside a D P."
+     },
+     {
+      "mark": "p0",
+      "text": "The UTAH extends to nouns: Agents and Themes get roles as with verbs.",
+      "min": 1.4,
+      "say": "The UTAH extends to nouns: Agents and Themes get roles as with verbs."
+     },
+     {
+      "mark": null,
+      "text": "For example: The therapist analysed Morticia. / The therapist’s analysis of Morticia.",
+      "min": 0,
+      "say": "For example: The therapist analysed Morticia., The therapist's analysis of Morticia."
+     },
+     {
+      "mark": "p1",
+      "text": "Little n has the Agent in its specifier and checks the case of a Theme.",
+      "min": 0,
+      "say": "Little n has the Agent in its specifier and checks the case of a Theme."
+     },
+     {
+      "mark": "p2",
+      "text": "Agents cannot be of-PPs; both Themes and Agents can be Saxon genitives.",
+      "min": 0,
+      "say": "Agents cannot be of-P Ps; both Themes and Agents can be Saxon genitives."
+     },
+     {
+      "mark": "p3",
+      "text": "D can check case in DP: English D has a strong [gen*] feature.",
+      "min": 0,
+      "say": "D can check case in D P: English D has a strong gen star feature."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Which statement about arguments inside a DP matches the chapter?",
+      "min": 0,
+      "say": "Which statement about arguments inside a D P matches the chapter?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Agents can be realized as of-PPs.",
+      "min": 0,
+      "say": "Option one: Agents can be realized as of-P Ps."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Both Themes and Agents can be realized as Saxon genitives.",
+      "min": 0,
+      "say": "Option two: Both Themes and Agents can be realized as Saxon genitives."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Themes can only be realized as Saxon genitives.",
+      "min": 0,
+      "say": "Option three: Themes can only be realized as Saxon genitives."
+     }
+    ]
+   },
+   {
+    "id": "hier",
+    "kind": "chain",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "The nominal Hierarchy of Projections.",
+      "min": 0,
+      "say": "The nominal Hierarchy of Projections."
+     },
+     {
+      "mark": null,
+      "text": "Nominal:  D > (Poss) > n > N.",
+      "min": 0,
+      "say": "Nominal: D over (Poss) over n over N."
+     },
+     {
+      "mark": "b0",
+      "text": "D. determiner; strong [gen*] in English.",
+      "min": 2.2,
+      "say": "D. determiner; strong gen star in English."
+     },
+     {
+      "mark": "b1",
+      "text": "(Poss). optional; its specifier holds a possessor.",
+      "min": 0,
+      "say": "(Poss). optional; its specifier holds a possessor."
+     },
+     {
+      "mark": "b2",
+      "text": "n. little n: Agent in its specifier; checks a Theme.",
+      "min": 0,
+      "say": "N. little n: Agent in its specifier; checks a Theme."
+     },
+     {
+      "mark": "b3",
+      "text": "N. the noun.",
+      "min": 0,
+      "say": "N. the noun."
+     }
+    ]
+   },
+   {
+    "id": "dp",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "The Saxon genitive.",
+      "min": 0,
+      "say": "The Saxon genitive."
+     },
+     {
+      "mark": "s0",
+      "text": "Little n has the Agent in its specifier, as little v does in a clause.",
+      "min": 3.0,
+      "say": "Little n has the Agent in its specifier, as little v does in a clause."
+     },
+     {
+      "mark": "s1",
+      "text": "Little n’s [of] case feature checks the Theme: it shows up as an of-PP.",
+      "min": 0,
+      "say": "Little n's of case feature checks the Theme: it shows up as an of-P P."
+     },
+     {
+      "mark": "s2",
+      "text": "D’s strong [gen*] triggers the Agent to move to the specifier of DP.",
+      "min": 0,
+      "say": "D's strong gen star triggers the Agent to move to the specifier of D P."
+     },
+     {
+      "mark": "s3",
+      "text": "The moved Agent is spelled as a Saxon genitive. AP and PP modifiers adjoin to nP.",
+      "min": 0,
+      "say": "The moved Agent is spelled as a Saxon genitive. A P and P P modifiers adjoin to little n P."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What does the strong [gen*] feature on D do?",
+      "min": 0,
+      "say": "What does the strong gen star feature on D do?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: It assigns the Theme its θ-role.",
+      "min": 0,
+      "say": "Option one: It assigns the Theme its theta-role."
+     },
+     {
+      "mark": null,
+      "text": "Option two: It makes the noun plural.",
+      "min": 0,
+      "say": "Option two: It makes the noun plural."
+     },
+     {
+      "mark": null,
+      "text": "Option three: It triggers the Agent or a possessor to move to the specifier of DP.",
+      "min": 0,
+      "say": "Option three: It triggers the Agent or a possessor to move to the specifier of D P."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Noun phrases are DPs: D heads them even when null, and Ds compete for a single position.",
+      "min": 1.0,
+      "say": "Noun phrases are D Ps: D heads them even when null, and Ds compete for a single position."
+     },
+     {
+      "mark": "w1",
+      "text": "DP mirrors the clause: little n takes an Agent and checks a Theme; [gen*] on D gives the Saxon genitive.",
+      "min": 0,
+      "say": "D P mirrors the clause: little n takes an Agent and checks a Theme; gen star on D gives the Saxon genitive."
+     },
+     {
+      "mark": "w2",
+      "text": "The nominal hierarchy is D > (Poss) > n > N; modifiers adjoin to nP; languages differ in feature strength.",
+      "min": 0,
+      "say": "The nominal hierarchy is D over (Poss) over n over N; modifiers adjoin to little n P; languages differ in feature strength."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "Two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 7, Functional Categories II: DP. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 7, Functional Categories II: D P. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch08": {
+  "number": 8,
+  "title": "Functional Categories III: CP",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 8. Functional Categories III: CP.",
+      "min": 0,
+      "say": "Chapter 8. Functional Categories III: C P."
+     },
+     {
+      "mark": "sub",
+      "text": "What sits above TP, and what do non-finite clauses reveal?",
+      "min": 2.2,
+      "say": "What sits above T P, and what do non-finite clauses reveal?"
+     },
+     {
+      "mark": "ex",
+      "text": "For example: Medea tried to poison her children.",
+      "min": 4.2,
+      "say": "For example: Medea tried to poison her children."
+     }
+    ]
+   },
+   {
+    "id": "comp",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Every clause has a C.",
+      "min": 0,
+      "say": "Every clause has a C."
+     },
+     {
+      "mark": "p0",
+      "text": "All clauses contain a C, so the hierarchy starts C > T > (Neg) > … > v > V.",
+      "min": 1.4,
+      "say": "All clauses contain a C, so the hierarchy starts C over T over (Neg) over . over v over V."
+     },
+     {
+      "mark": "p1",
+      "text": "C holds the clause-type feature: it makes a CP a question or a statement.",
+      "min": 0,
+      "say": "C holds the clause-type feature: it makes a C P a question or a statement."
+     },
+     {
+      "mark": "p2",
+      "text": "Verbs choose the kind of clause they accept.",
+      "min": 0,
+      "say": "Verbs choose the kind of clause they accept."
+     },
+     {
+      "mark": null,
+      "text": "For example: Jason asked whether the potion was ready. / *Ron asked that ….",
+      "min": 0,
+      "say": "For example: Jason asked whether the potion was ready., starred Ron asked that ."
+     },
+     {
+      "mark": "p3",
+      "text": "That, whether and if are complementizers, not interchangeable.",
+      "min": 0,
+      "say": "That, whether and if are complementizers, not interchangeable."
+     },
+     {
+      "mark": null,
+      "text": "For example: Julie maintained that the barman was sober. / *… maintained if ….",
+      "min": 0,
+      "say": "For example: Julie maintained that the barman was sober., starred . maintained if ."
+     }
+    ]
+   },
+   {
+    "id": "sai",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Subject-auxiliary inversion.",
+      "min": 0,
+      "say": "Subject-auxiliary inversion."
+     },
+     {
+      "mark": "s0",
+      "text": "C bears the interpretable feature [Q]: this CP is a question.",
+      "min": 3.0,
+      "say": "C bears the interpretable feature Q: this C P is a question."
+     },
+     {
+      "mark": "s1",
+      "text": "T has an uninterpretable clause-type feature, valued by C as strong Q.",
+      "min": 0,
+      "say": "T has an uninterpretable clause-type feature, valued by C as strong Q."
+     },
+     {
+      "mark": "s2",
+      "text": "A strong feature needs locality, so T moves to C over the subject.",
+      "min": 0,
+      "say": "A strong feature needs locality, so T moves to C over the subject."
+     },
+     {
+      "mark": "s3",
+      "text": "Result: Had the potion boiled over?",
+      "min": 0,
+      "say": "Result: Had the potion boiled over?"
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What drives T-to-C movement in Had the potion boiled over?",
+      "min": 0,
+      "say": "What drives T to C movement in Had the potion boiled over?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Case checking on the subject.",
+      "min": 0,
+      "say": "Option one: Case checking on the subject."
+     },
+     {
+      "mark": null,
+      "text": "Option two: The EPP feature of C.",
+      "min": 0,
+      "say": "Option two: The E P P feature of C."
+     },
+     {
+      "mark": null,
+      "text": "Option three: A strong uninterpretable clause-type feature on T, valued as Q.",
+      "min": 0,
+      "say": "Option three: A strong uninterpretable clause-type feature on T, valued as Q."
+     }
+    ]
+   },
+   {
+    "id": "nonfin",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Three kinds of non-finite clause.",
+      "min": 0,
+      "say": "Three kinds of non-finite clause."
+     },
+     {
+      "mark": "p0",
+      "text": "Control: the clause has a null subject, PRO, and a null C.",
+      "min": 1.4,
+      "say": "Control: the clause has a null subject, big pro, and a null C."
+     },
+     {
+      "mark": null,
+      "text": "For example: Medea tried [to PRO poison her children]..",
+      "min": 0,
+      "say": "For example: Medea tried to big pro poison her children."
+     },
+     {
+      "mark": "p1",
+      "text": "ECM: a verb takes a TP; its subject gets case from v[acc].",
+      "min": 0,
+      "say": "E C M: a verb takes a T P; its subject gets case from vacc."
+     },
+     {
+      "mark": null,
+      "text": "For example: We believed [Zeus to be omnipotent]..",
+      "min": 0,
+      "say": "For example: We believed Zeus to be omnipotent."
+     },
+     {
+      "mark": "p2",
+      "text": "Raising: the subject moves, driven by the EPP of the higher T.",
+      "min": 0,
+      "say": "Raising: the subject moves, driven by the E P P of the higher T."
+     },
+     {
+      "mark": null,
+      "text": "For example: Agamemnon seems to be a maniac..",
+      "min": 0,
+      "say": "For example: Agamemnon seems to be a maniac."
+     },
+     {
+      "mark": "p3",
+      "text": "V2 variation comes from the strength of a clause-type value on T and [top] on C.",
+      "min": 0,
+      "say": "V2 variation comes from the strength of a clause-type value on T and top on C."
+     }
+    ]
+   },
+   {
+    "id": "nf",
+    "kind": "table",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Non-finite clauses and their explanations.",
+      "min": 0,
+      "say": "Non-finite clauses and their explanations."
+     },
+     {
+      "mark": "r0",
+      "text": "Control. Example: Medea tried to poison her children. Explanation: headed by a null C[null]; the subject is PRO.",
+      "min": 1.4,
+      "say": "Control. Example: Medea tried to poison her children. Explanation: headed by a null Cnull; the subject is big pro."
+     },
+     {
+      "mark": "r1",
+      "text": "ECM. Example: We believed Zeus to be omnipotent. Explanation: selected by a V taking TP; case checked by v[acc].",
+      "min": 0,
+      "say": "E C M. Example: We believed Zeus to be omnipotent. Explanation: selected by a V taking T P; case checked by vacc."
+     },
+     {
+      "mark": "r2",
+      "text": "Raising. Example: Agamemnon seems to be a maniac. Explanation: EPP of the higher T drives the movement.",
+      "min": 0,
+      "say": "Raising. Example: Agamemnon seems to be a maniac. Explanation: E P P of the higher T drives the movement."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What is the subject of the non-finite clause in Medea tried to poison her children?",
+      "min": 0,
+      "say": "What is the subject of the non-finite clause in Medea tried to poison her children?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: PRO, a null pronominal subject.",
+      "min": 0,
+      "say": "Option one: big pro, a null pronominal subject."
+     },
+     {
+      "mark": null,
+      "text": "Option two: A second, silent copy of the word Medea.",
+      "min": 0,
+      "say": "Option two: A second, silent copy of the word Medea."
+     },
+     {
+      "mark": null,
+      "text": "Option three: The word to.",
+      "min": 0,
+      "say": "Option three: The word to."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "All clauses have a C, which holds the clause-type feature: the hierarchy is C > T > … > v > V.",
+      "min": 1.0,
+      "say": "All clauses have a C, which holds the clause-type feature: the hierarchy is C over T over . over v over V."
+     },
+     {
+      "mark": "w1",
+      "text": "Strong Q on T triggers T-to-C movement: subject-auxiliary inversion in yes/no questions.",
+      "min": 0,
+      "say": "Strong Q on T triggers T to C movement: subject-auxiliary inversion in yes or no questions."
+     },
+     {
+      "mark": "w2",
+      "text": "Control clauses have a null C and PRO; ECM subjects get case from v[acc]; raising is driven by EPP.",
+      "min": 0,
+      "say": "Control clauses have a null C and big pro; E C M subjects get case from vacc; raising is driven by E P P."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "Two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 8, Functional Categories III: CP. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 8, Functional Categories III: C P. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch09": {
+  "number": 9,
+  "title": "Wh-movement",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 9. Wh-movement.",
+      "min": 0,
+      "say": "Chapter 9. W H movement."
+     },
+     {
+      "mark": "sub",
+      "text": "What moves in a question, and what makes it move?",
+      "min": 2.2,
+      "say": "What moves in a question, and what makes it move?"
+     },
+     {
+      "mark": "ex",
+      "text": "For example: Who did Medea poison?",
+      "min": 4.2,
+      "say": "For example: Who did Medea poison?"
+     }
+    ]
+   },
+   {
+    "id": "wh",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "What drives wh-movement.",
+      "min": 0,
+      "say": "What drives W H movement."
+     },
+     {
+      "mark": "p0",
+      "text": "Wh-movement is driven by a strong wh-feature on C.",
+      "min": 1.4,
+      "say": "W H movement is driven by a strong W H feature on C."
+     },
+     {
+      "mark": "p1",
+      "text": "Wh-words carry a wh-feature plus a category and a meaning.",
+      "min": 0,
+      "say": "W H words carry a W H feature plus a category and a meaning."
+     },
+     {
+      "mark": null,
+      "text": "For example: who [wh, D, human]   where [wh, P, locational].",
+      "min": 0,
+      "say": "For example: who W H and D and human where W H and P and locational."
+     },
+     {
+      "mark": "p2",
+      "text": "Yes/no questions also have a wh-expression: a null Op[wh] in the specifier of CP.",
+      "min": 0,
+      "say": "Yes or no questions also have a W H expression: a null Opwh in the specifier of C P."
+     },
+     {
+      "mark": "p3",
+      "text": "In subject wh-questions T needs no move to C.",
+      "min": 0,
+      "say": "In subject W H questions T needs no move to C."
+     },
+     {
+      "mark": null,
+      "text": "For example: Who ate the cake? / Who did Medea poison?.",
+      "min": 0,
+      "say": "For example: Who ate the cake?, Who did Medea poison?"
+     }
+    ]
+   },
+   {
+    "id": "who",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Who moves to CP.",
+      "min": 0,
+      "say": "Who moves to C P."
+     },
+     {
+      "mark": "s0",
+      "text": "C carries a strong wh-feature: it needs a wh-phrase nearby.",
+      "min": 3.0,
+      "say": "C carries a strong W H feature: it needs a W H phrase nearby."
+     },
+     {
+      "mark": "s1",
+      "text": "Who starts out as the object of poison.",
+      "min": 0,
+      "say": "Who starts out as the object of poison."
+     },
+     {
+      "mark": "s2",
+      "text": "It moves to the specifier of CP, which checks the strong feature.",
+      "min": 0,
+      "say": "It moves to the specifier of C P, which checks the strong feature."
+     },
+     {
+      "mark": "s3",
+      "text": "T also moves to C, so did comes before the subject: Who did Medea poison?",
+      "min": 0,
+      "say": "T also moves to C, so did comes before the subject: Who did Medea poison?"
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What triggers wh-movement in the chapter’s analysis?",
+      "min": 0,
+      "say": "What triggers W H movement in the chapter's analysis?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: The EPP feature of T.",
+      "min": 0,
+      "say": "Option one: The E P P feature of T."
+     },
+     {
+      "mark": null,
+      "text": "Option two: A strong wh-feature on C.",
+      "min": 0,
+      "say": "Option two: A strong W H feature on C."
+     },
+     {
+      "mark": null,
+      "text": "Option three: A weak wh-feature on C.",
+      "min": 0,
+      "say": "Option three: A weak W H feature on C."
+     }
+    ]
+   },
+   {
+    "id": "multi",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Several wh-words, and none that move.",
+      "min": 0,
+      "say": "Several W H words, and none that move."
+     },
+     {
+      "mark": "p0",
+      "text": "In multiple wh-questions only one wh-phrase needs to move.",
+      "min": 1.4,
+      "say": "In multiple W H questions only one W H phrase needs to move."
+     },
+     {
+      "mark": "p1",
+      "text": "Superiority: the locality condition on Agree applies to wh-matching.",
+      "min": 0,
+      "say": "Superiority: the locality condition on Agree applies to W H matching."
+     },
+     {
+      "mark": "p2",
+      "text": "Wh-in situ: C has a weak [uwh], so the wh-phrase stays put.",
+      "min": 0,
+      "say": "W H in situ: C has a weak uwh, so the W H phrase stays put."
+     },
+     {
+      "mark": null,
+      "text": "For example: Medea saw who?.",
+      "min": 0,
+      "say": "For example: Medea saw who?"
+     },
+     {
+      "mark": "p3",
+      "text": "Cross-clausal wh-movement stops in the intermediate specifier of CP.",
+      "min": 0,
+      "say": "Cross-clausal W H movement stops in the intermediate specifier of C P."
+     }
+    ]
+   },
+   {
+    "id": "wtab",
+    "kind": "table",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Phenomenon and explanation.",
+      "min": 0,
+      "say": "Phenomenon and explanation."
+     },
+     {
+      "mark": "r0",
+      "text": "One wh-word. Explanation: it moves to the specifier of CP, triggered by strong wh on C.",
+      "min": 1.4,
+      "say": "One W H word. Explanation: it moves to the specifier of C P, triggered by strong W H on C."
+     },
+     {
+      "mark": "r1",
+      "text": "Yes/no questions. Explanation: a null Op[wh] merges in the specifier of CP.",
+      "min": 0,
+      "say": "Yes or no questions. Explanation: a null Opwh merges in the specifier of C P."
+     },
+     {
+      "mark": "r2",
+      "text": "Subject wh-questions. Explanation: T’s clause-type feature can take [wh] as value: no T-to-C.",
+      "min": 0,
+      "say": "Subject W H questions. Explanation: T's clause-type feature can take W H as value: no T to C."
+     },
+     {
+      "mark": "r3",
+      "text": "Superiority. Explanation: the locality condition on Agree applies to wh-matching.",
+      "min": 0,
+      "say": "Superiority. Explanation: the locality condition on Agree applies to W H matching."
+     },
+     {
+      "mark": "r4",
+      "text": "Wh-in situ languages. Explanation: a weak [uwh] feature on C.",
+      "min": 0,
+      "say": "W H in situ languages. Explanation: a weak uwh feature on C."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What does the chapter propose for languages with generalized wh-in situ?",
+      "min": 0,
+      "say": "What does the chapter propose for languages with generalized W H in situ?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: A strong [uwh] on C.",
+      "min": 0,
+      "say": "Option one: A strong uwh on C."
+     },
+     {
+      "mark": null,
+      "text": "Option two: A null Op[wh] in every clause.",
+      "min": 0,
+      "say": "Option two: A null Opwh in every clause."
+     },
+     {
+      "mark": null,
+      "text": "Option three: A weak [uwh] feature on C.",
+      "min": 0,
+      "say": "Option three: A weak uwh feature on C."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Wh-movement is driven by a strong wh-feature on C; yes/no questions use a null Op[wh].",
+      "min": 1.0,
+      "say": "W H movement is driven by a strong W H feature on C; yes or no questions use a null Opwh."
+     },
+     {
+      "mark": "w1",
+      "text": "Subject wh-questions need no T-to-C movement; superiority follows from locality of Agree.",
+      "min": 0,
+      "say": "Subject W H questions need no T to C movement; superiority follows from locality of Agree."
+     },
+     {
+      "mark": "w2",
+      "text": "Cross-clausal movement stops in the intermediate specifier of CP; weak [uwh] gives wh-in situ.",
+      "min": 0,
+      "say": "Cross-clausal movement stops in the intermediate specifier of C P; weak uwh gives W H in situ."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "Two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 9, Wh-movement. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 9, W H movement. Well done."
+     }
+    ]
+   }
+  ]
+ },
+ "ch10": {
+  "number": 10,
+  "title": "Locality",
+  "beats": [
+   {
+    "id": "intro",
+    "kind": "intro",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter 10. Locality.",
+      "min": 0,
+      "say": "Chapter 10. Locality."
+     },
+     {
+      "mark": "sub",
+      "text": "How far can a wh-phrase travel in a single step?",
+      "min": 2.2,
+      "say": "How far can a W H phrase travel in a single step?"
+     },
+     {
+      "mark": "ex",
+      "text": "For example: *What did you ask who saw?",
+      "min": 4.2,
+      "say": "For example: starred What did you ask who saw?"
+     }
+    ]
+   },
+   {
+    "id": "cyc",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Wh-movement goes step by step.",
+      "min": 0,
+      "say": "W H movement goes step by step."
+     },
+     {
+      "mark": "p0",
+      "text": "Wh-movement proceeds from the specifier of one CP to the specifier of the next.",
+      "min": 1.4,
+      "say": "W H movement proceeds from the specifier of one C P to the specifier of the next."
+     },
+     {
+      "mark": "p1",
+      "text": "Evidence comes from dialectal English, Scottish Gaelic and Spanish.",
+      "min": 0,
+      "say": "Evidence comes from dialectal English, Scottish Gaelic and Spanish."
+     },
+     {
+      "mark": null,
+      "text": "For example: What all did you get for Christmas?.",
+      "min": 0,
+      "say": "For example: What all did you get for Christmas?"
+     },
+     {
+      "mark": "p2",
+      "text": "Agree sees no further than the specifier of the next lowest CP.",
+      "min": 0,
+      "say": "Agree sees no further than the specifier of the next lowest C P."
+     },
+     {
+      "mark": "p3",
+      "text": "An embedded C may optionally bear a strong [uwh*]; both ideas are part of UG.",
+      "min": 0,
+      "say": "An embedded C may optionally bear a strong uwh star; both ideas are part of U G."
+     }
+    ]
+   },
+   {
+    "id": "stop",
+    "kind": "tree",
+    "lead": 0.3,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "A stop at the edge.",
+      "min": 0,
+      "say": "A stop at the edge."
+     },
+     {
+      "mark": "s0",
+      "text": "An embedded C may optionally bear [uwh*].",
+      "min": 3.0,
+      "say": "An embedded C may optionally bear uwh star."
+     },
+     {
+      "mark": "s1",
+      "text": "The wh-phrase moves to the specifier of the embedded CP.",
+      "min": 0,
+      "say": "The W H phrase moves to the specifier of the embedded C P."
+     },
+     {
+      "mark": "s2",
+      "text": "There it stays visible: matching reaches the specifier of an embedded phase.",
+      "min": 0,
+      "say": "There it stays visible: matching reaches the specifier of an embedded phase."
+     },
+     {
+      "mark": "s3",
+      "text": "A higher C can match it from there; anything deeper is out of reach.",
+      "min": 0,
+      "say": "A higher C can match it from there; anything deeper is out of reach."
+     }
+    ]
+   },
+   {
+    "id": "q1",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "What does the Phase Impenetrability Constraint say?",
+      "min": 0,
+      "say": "What does the Phase Impenetrability Constraint say?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Feature checking reaches no further than the specifier of an embedded phase.",
+      "min": 0,
+      "say": "Option one: Feature checking reaches no further than the specifier of an embedded phase."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Wh-phrases may never leave their clause.",
+      "min": 0,
+      "say": "Option two: W H phrases may never leave their clause."
+     },
+     {
+      "mark": null,
+      "text": "Option three: Every C must bear [uwh*].",
+      "min": 0,
+      "say": "Option three: Every C must bear uwh star."
+     }
+    ]
+   },
+   {
+    "id": "island",
+    "kind": "points",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Islands for wh-movement.",
+      "min": 0,
+      "say": "Islands for W H movement."
+     },
+     {
+      "mark": "p0",
+      "text": "The PIC rules out movement from inside a phase that is too deep.",
+      "min": 1.4,
+      "say": "The P I C rules out movement from inside a phase that is too deep."
+     },
+     {
+      "mark": "p1",
+      "text": "Wh-islands: a wh-phrase cannot leave a CP with another wh-phrase.",
+      "min": 0,
+      "say": "W H islands: a W H phrase cannot leave a C P with another W H phrase."
+     },
+     {
+      "mark": null,
+      "text": "For example: *What did you ask who saw?.",
+      "min": 0,
+      "say": "For example: starred What did you ask who saw?"
+     },
+     {
+      "mark": "p2",
+      "text": "DP islands: a wh-phrase cannot leave a complement clause inside a DP.",
+      "min": 0,
+      "say": "D P islands: a W H phrase cannot leave a complement clause inside a D P."
+     },
+     {
+      "mark": null,
+      "text": "For example: *Which city do you believe the claim that Philip would invade?.",
+      "min": 0,
+      "say": "For example: starred Which city do you believe the claim that Philip would invade?"
+     },
+     {
+      "mark": "p3",
+      "text": "Subject and adjunct islands need one more condition: a phase must be in a θ-position.",
+      "min": 0,
+      "say": "Subject and adjunct islands need one more condition: a phase must be in a theta-position."
+     }
+    ]
+   },
+   {
+    "id": "ltab",
+    "kind": "table",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Phenomenon and explanation.",
+      "min": 0,
+      "say": "Phenomenon and explanation."
+     },
+     {
+      "mark": "r0",
+      "text": "Successive cyclicity of wh-movement. Explanation: PIC and optional [uwh*] on C.",
+      "min": 1.4,
+      "say": "Successive cyclicity of W H movement. Explanation: P I C and optional uwh star on C."
+     },
+     {
+      "mark": "r1",
+      "text": "DP islands and wh-islands. Explanation: the PIC.",
+      "min": 0,
+      "say": "D P islands and W H islands. Explanation: the P I C."
+     },
+     {
+      "mark": "r2",
+      "text": "Subject and adjunct islands. Explanation: a phase must be in a θ-position for Agree.",
+      "min": 0,
+      "say": "Subject and adjunct islands. Explanation: a phase must be in a theta-position for Agree."
+     },
+     {
+      "mark": "r3",
+      "text": "*Who seemed (that) had poisoned Jason?. Explanation: Improper Movement Restriction: only wh-features are visible in the specifier of CP.",
+      "min": 0,
+      "say": "Starred Who seemed (that) had poisoned Jason? Explanation: Improper Movement Restriction: only W H features are visible in the specifier of C P."
+     }
+    ]
+   },
+   {
+    "id": "q2",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Quick check.",
+      "min": 0,
+      "say": "Quick check."
+     },
+     {
+      "mark": null,
+      "text": "Which facts need the extra condition that a phase be in a θ-position?",
+      "min": 0,
+      "say": "Which facts need the extra condition that a phase be in a theta-position?"
+     },
+     {
+      "mark": null,
+      "text": "Option one: Wh-islands.",
+      "min": 0,
+      "say": "Option one: W H islands."
+     },
+     {
+      "mark": null,
+      "text": "Option two: Subject islands and adjunct islands.",
+      "min": 0,
+      "say": "Option two: Subject islands and adjunct islands."
+     },
+     {
+      "mark": null,
+      "text": "Option three: The successive cyclicity of wh-movement.",
+      "min": 0,
+      "say": "Option three: The successive cyclicity of W H movement."
+     }
+    ]
+   },
+   {
+    "id": "wrap",
+    "kind": "summary",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Summary.",
+      "min": 0,
+      "say": "Summary."
+     },
+     {
+      "mark": "w0",
+      "text": "Wh-movement is successive-cyclic: specifier of one CP to the next, helped by optional [uwh*].",
+      "min": 1.0,
+      "say": "W H movement is successive-cyclic: specifier of one C P to the next, helped by optional uwh star."
+     },
+     {
+      "mark": "w1",
+      "text": "The PIC: feature checking reaches no further than an embedded phase’s specifier; this rules out wh- and DP islands.",
+      "min": 0,
+      "say": "The P I C: feature checking reaches no further than an embedded phase's specifier; this rules out W H and D P islands."
+     },
+     {
+      "mark": "w2",
+      "text": "Subject and adjunct islands add a condition: a phase must be in a θ-position. The book calls these stipulations.",
+      "min": 0,
+      "say": "Subject and adjunct islands add a condition: a phase must be in a theta-position. The book calls these stipulations."
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "kind": "quiz",
+    "lead": 0.4,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "Chapter practice.",
+      "min": 0,
+      "say": "Chapter practice."
+     },
+     {
+      "mark": null,
+      "text": "two questions follow. Choose an answer to each, then check it.",
+      "min": 0,
+      "say": "Two questions follow. Choose an answer to each, then check it."
+     }
+    ]
+   },
+   {
+    "id": "finish",
+    "kind": "finish",
+    "lead": 0.5,
+    "sentences": [
+     {
+      "mark": null,
+      "text": "That's the end of Chapter 10, Locality. Well done.",
+      "min": 0,
+      "say": "That's the end of Chapter 10, Locality. Well done."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subjects and Objects · Core Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 6, title: "Subjects and Objects", minutes: 4, next: "../ch07/" };
+
+const BEATS = [
+  K.intro('intro', 'Chapter 6', 'Subjects and Objects',
+    'Why can a subject seem to sit in two places in one clause?',
+    'The dragons had all eaten the pigs.'),
+  K.points('two', 'Two subject positions', 'Two subject positions', [
+    'Subjects are Merged in the specifier of little vP, where they get their θ-role.',
+    { t: 'A quantifier can be stranded behind the moved subject.', e: 'The dragons had all eaten the pigs.' },
+    { t: 'An expletive can fill the higher position.', e: 'There are many fish in the sea.' },
+    'One position is for the θ-role; the other is for case and the EPP.',
+  ]),
+  K.tree('unacc', 'Object to subject',
+    K.N('TP', [
+      K.W('DP', 'Gilgamesh', { id: 'sub' }),
+      K.N('T′', [K.N('T [nom, EPP]', null, { id: 'T' }), K.N('vP', [K.N('v'), K.N('VP', [K.W('V', 'arrives'), K.TR('DP', 'Gilgamesh', 'tobj')])], { id: 'vp' })]),
+    ], { id: 'top' }),
+    [
+      { t: 'An unaccusative little v has no specifier and no [acc] feature.', hl: ['vp'] },
+      { t: 'The only argument, Gilgamesh, is Merged as the object of arrives.', hl: ['tobj'] },
+      { t: 'T’s EPP feature is strong and nothing intervenes, so the object moves.', hl: ['T'], arr: ['obj'] },
+      { t: 'It checks EPP in the specifier of TP and receives [nom] from T.', hl: ['sub'] },
+    ],
+    [{ id: 'obj', from: 'tobj', to: 'sub', kind: 'move' }]),
+  K.points('case', 'Case, EPP and locality', 'Why subjects usually move', [
+    'T bears [nom] and little v bears [acc]: this fits the case of pronouns.',
+    'T’s EPP is a strong uninterpretable N feature, checked by the specifier of TP.',
+    'Locality of Matching: Agree fails if a matching feature intervenes.',
+    'A thematic subject intervenes, so the subject, not the object, normally moves.',
+  ]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-epp', q: 'What is special about the EPP feature compared with c-selectional features?',
+    o: ['It is not tied to any θ-role: it is a purely formal feature', 'It is a weak feature checked at a distance', 'It assigns accusative case to the object'], a: 0,
+    yes: 'Right: like selection it is checked under sisterhood, but it has no θ-role attached.',
+    w: ['The chapter calls it strong, so it is not checked at a distance.', 'Accusative is a feature of little v, not of the EPP.'],
+  }]),
+  K.points('pass', 'Unaccusatives and passives', 'Objects that move to subject position', [
+    'With no thematic subject, the object can move to the subject position.',
+    { t: 'Passives and unaccusatives show this.', e: 'Medea killed Jason. / Jason was killed (by Medea).' },
+    'Pass is added to the hierarchy: T > Neg > Perf > Prog > Pass > v > V.',
+    'Italian ne-cliticization and Hebrew possessor datives support the analysis.',
+  ]),
+  K.table('phen', 'Phenomena and explanations', 'Phenomenon and explanation', [
+    { h: 'Phenomenon', w: 3 }, { h: 'Explanation', w: 5 },
+  ], [
+    ['Floating quantifiers', 'stranded after movement from the specifier of vP to the specifier of TP'],
+    ['Expletive constructions', 'EPP checked by the expletive, [nom] by the subject left in place'],
+    ['Case on pronouns', '[nom] on T, [acc] on v, EPP and Locality of Matching'],
+    ['(One type of) VSO', 'weak EPP on T, with the verb raising'],
+  ]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-exp', q: 'In There are many fish in the sea, what checks the EPP feature?',
+    o: ['The subject many fish, which stays in place', 'The expletive there', 'The Pass head'], a: 1,
+    yes: 'Right: the expletive checks the EPP, while the subject left in place checks [nom].',
+    w: ['The subject left in place checks [nom], not the EPP.', 'No Pass head is involved: this is not a passive.'],
+  }]),
+  K.summary('wrap', [
+    'There are two subject positions: the specifier of vP for the θ-role, the specifier of TP for case and EPP.',
+    'EPP, [nom] on T, [acc] on v and Locality of Matching decide which phrase moves and how it is cased.',
+    'Without a thematic subject, objects of unaccusatives and passives move; EPP strength can vary.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-all', q: 'In The dragons had all eaten the pigs, what has been stranded?',
+      o: ['The quantifier all', 'The verb eaten', 'The expletive there'], a: 0,
+      yes: 'Right: the subject moved from the specifier of vP, leaving the quantifier behind.',
+      w: ['The verb is not what is stranded in this construction.', 'There is no expletive in this sentence.'] },
+    { id: 'p-int', q: 'Why does a thematic subject, not the object, normally move to the specifier of TP?',
+      o: ['Objects can never move', 'The subject intervenes, so Locality of Matching blocks the object', 'Little v has no [acc] feature'], a: 1,
+      yes: 'Right: the subject intervenes between T and the object.',
+      w: ['Objects do move when there is no thematic subject: unaccusatives and passives.', '[acc] concerns the object’s case; it is the intervening subject that blocks movement.'] },
+  ], true),
+  K.finish(),
+];
+
+K.boot(BEATS);
+</script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Representing Phrase Structure · Core Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 4, title: "Representing Phrase Structure", minutes: 4, next: "../ch05/" };
+
+const BEATS = [
+  K.intro('intro', 'Chapter 4', 'Representing Phrase Structure',
+    'Merge plus selection gives phrases a fixed shape: complements, specifiers and adjuncts.',
+    '*Myself shaved me'),
+  K.tree('xp', 'The shape of a phrase',
+    K.N('XP', [
+      K.N('XP', [K.N('Specifier', null, { id: 'spec' }), K.N('X′', [K.N('X', null, { id: 'x' }), K.N('Complement', null, { id: 'comp' })], { id: 'xbar' })], { id: 'xp' }),
+      K.N('Adjunct', null, { id: 'adj' }),
+    ], { id: 'top' }),
+    [
+      { t: 'A complement is the sister of the head X: its first Merge.', hl: ['x', 'comp'] },
+      { t: 'A specifier is the sister of X′: the outcome of a second Merge.', hl: ['xbar', 'spec'] },
+      { t: 'An adjunct is the sister of an XP; no selectional feature is checked.', hl: ['xp', 'adj'] },
+      { t: 'Adding the adjunct does not change the level: the phrase stays XP.', hl: ['top'] },
+    ]),
+  K.points('adj', 'Adjuncts', 'Adjuncts modify; they are not selected', [
+    { t: 'Adjuncts get no θ-role: they place or modify the situation.', e: 'Anson demonized David every day / at the club.' },
+    'Adjunct is a position, not a category: PPs and adverbs (almost constantly) can be adjuncts.',
+    { t: 'An adjunct leaves the phrase’s distribution unchanged.', e: 'I burnt the letters (quickly).' },
+    'So adjuncts come in by Adjoin, which needs no trigger, not by Merge.',
+  ]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-adjunct', q: 'What marks an adjunct, compared with a complement?',
+    o: ['It is the sister of an XP and checks no selectional feature', 'It is the sister of a lexical item', 'It is the head of the phrase it joins'], a: 0,
+    yes: 'Right: adjuncts are sisters of XP nodes and are not added by checking a selectional feature.',
+    w: ['That describes a complement: the sister of a lexical item.', 'Adjuncts are never heads: the phrase behaves the same with or without them.'],
+  }]),
+  K.tree('ccmd', 'C-command',
+    K.N('VP', [K.N('myself', null, { id: 'myself' }), K.N('V′', [K.N('shaved'), K.N('me', null, { id: 'me' })], { id: 'vbar' })]),
+    [
+      { t: 'A node c-commands its sister and everything contained in its sister.' },
+      { t: 'The sister of myself is V′, which contains me: myself c-commands me.', hl: ['myself', 'vbar', 'me'] },
+      { t: 'The sister of me is shaved: me does not c-command myself.', hl: ['me', 'myself'] },
+      { t: 'A reflexive needs a c-commanding antecedent: so *Myself shaved me.' },
+    ]),
+  K.points('ditr', 'Ditransitives', 'Layers inside the verb phrase', [
+    { t: 'Coordination suggests the object and Goal can form a constituent.', e: 'Sam gave [the cloak to Lee] and [the magic chalice to Matthew].' },
+    { t: 'A reflexive must be c-commanded by its antecedent.', e: '*Emily showed himself Benjamin / Emily showed Benjamin himself' },
+    'Flat and simple adjunction structures predict the wrong c-command facts.',
+    'The layered structure fits: little v takes a VP as its complement.',
+  ]),
+  K.tree('shell', 'A VP shell',
+    K.N('v′', [
+      K.W('v', 'v + show', { id: 'vshow' }),
+      K.N('VP', [K.TRI('NP', 'the photo', { id: 'np' }), K.N('V′', [K.TR('V', '⟨show⟩', 'trace'), K.TRI('PP', 'to Benjamin', { id: 'pp' })])], { id: 'vp' }),
+    ], { id: 'top' }),
+    [
+      { t: 'V first checks its [uP] feature by Merging the PP.', hl: ['pp'] },
+      { t: 'The NP, as specifier of V, checks the remaining [uN].', hl: ['np'] },
+      { t: 'Little v takes the whole VP: the Hierarchy of Projections, v > V.', hl: ['vp'] },
+      { t: 'Show moves up to v, leaving a trace in angled brackets.', hl: ['vshow', 'trace'], arr: ['mv'] },
+    ],
+    [{ id: 'mv', from: 'trace', to: 'vshow', kind: 'head' }]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-prec', q: 'Why is the Reflexive Generalization stated with c-command and not precedence?',
+    o: ['Reflexives never follow their antecedents', 'In *The man I saw shaved myself, I precedes myself but does not c-command it', 'Objects always precede subjects'], a: 1,
+    yes: 'Right: the pronoun inside The man I saw comes first but sits too deep to c-command myself.',
+    w: ['I shaved myself is fine, and there the antecedent comes first.', 'The subject c-commands the object, not the reverse; nothing says objects come first.'],
+  }]),
+  K.summary('wrap', [
+    'A complement, specifier and adjunct are sisters of X, X′ and XP, in that order.',
+    'A node c-commands its sister and everything inside it; reflexives need a c-commanding antecedent.',
+    'Ditransitives have a layered VP shell: little v takes a VP, and the verb moves up to v.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-spec', q: 'In the XP template, which node is the sister of X′?',
+      o: ['The complement', 'The specifier', 'The adjunct'], a: 1,
+      yes: 'Right: the specifier is the sister of X′.',
+      w: ['The complement is the sister of the head X itself.', 'The adjunct is the sister of an XP.'] },
+    { id: 'p-hop', q: 'What does the Hierarchy of Projections say about little v?',
+      o: ['It always has a VP complement', 'It always has a PP specifier', 'It c-selects the VP by assigning it a θ-role'], a: 0,
+      yes: 'Right: whenever there is a little v, its complement is a VP.',
+      w: ['The book links an NP Agent to the specifier of vP, and a PP Goal to V.', 'There is no clear sense in which v assigns a θ-role to its VP, which is why this is not selection.'] },
+  ], true),
+  K.finish(),
+];
+
+K.boot(BEATS);
+</script>
+</body>
+</html>

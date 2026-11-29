@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Functional Categories II: DP · Core Syntax</title>
+<link rel="stylesheet" href="../lib/engine.css">
+<link rel="expect" href="#bar" blocking="render">
+</head>
+<body>
+<script src="../lib/engine.js"></script>
+<script src="../lib/kit.js"></script>
+<script src="audio/en/timings.js"></script>
+<script>
+'use strict';
+const CHAPTER = { number: 7, title: "Functional Categories II: DP", minutes: 4, next: "../ch08/" };
+
+const BEATS = [
+  K.intro('intro', 'Chapter 7', 'Functional Categories II: DP',
+    'Does a noun phrase have a head, the way a clause does?',
+    'The therapist’s analysis of Morticia'),
+  K.points('dhead', 'Ds as heads', 'Noun phrases are headed by D', [
+    'Clauses are headed by T; noun phrases are headed by a D, not by N.',
+    { t: 'Ds are in complementary distribution: only one can appear.', e: '*The this man   *Some those letters' },
+    'The Hierarchy of Projections extends to the nominal domain, so one D fits.',
+    'Even a DP with no visible determiner has a null D.',
+  ]),
+  K.points('roles', 'Roles inside DP', 'Arguments inside a DP', [
+    { t: 'The UTAH extends to nouns: Agents and Themes get roles as with verbs.', e: 'The therapist analysed Morticia. / The therapist’s analysis of Morticia' },
+    'Little n has the Agent in its specifier and checks the case of a Theme.',
+    'Agents cannot be of-PPs; both Themes and Agents can be Saxon genitives.',
+    'D can check case in DP: English D has a strong [gen*] feature.',
+  ]),
+  K.quiz('q1', 'Quick check', [{
+    id: 'c-args', q: 'Which statement about arguments inside a DP matches the chapter?',
+    o: ['Agents can be realized as of-PPs', 'Both Themes and Agents can be realized as Saxon genitives', 'Themes can only be realized as Saxon genitives'], a: 1,
+    yes: 'Right: the analysis lets both appear as Saxon genitives.',
+    w: ['The chapter says Agents cannot be realized as of-PPs.', 'Themes also appear as of-PPs, as in analysis of Morticia.'],
+  }]),
+  K.chain('hier', 'Nominal hierarchy', 'The nominal Hierarchy of Projections', 'Nominal:  D > (Poss) > n > N', [
+    { l: 'D', s: 'determiner; strong [gen*] in English' },
+    { l: '(Poss)', s: 'optional; its specifier holds a possessor' },
+    { l: 'n', s: 'little n: Agent in its specifier; checks a Theme' },
+    { l: 'N', s: 'the noun' },
+  ]),
+  K.tree('dp', 'The Saxon genitive',
+    K.N('DP', [
+      K.TRI('DP', 'the therapist', { id: 'ag' }),
+      K.N('D′', [K.N('D [gen*]', null, { id: 'D' }), K.N('nP', [K.TR('DP', 'the therapist', 'tag'), K.N('n′', [K.N('n'), K.N('NP', [K.W('N', 'analysis'), K.TRI('PP', 'of Morticia', { id: 'pp' })])])])]),
+    ], { id: 'top' }),
+    [
+      { t: 'Little n has the Agent in its specifier, as little v does in a clause.', hl: ['tag'] },
+      { t: 'Little n’s [of] case feature checks the Theme: it shows up as an of-PP.', hl: ['pp'] },
+      { t: 'D’s strong [gen*] triggers the Agent to move to the specifier of DP.', hl: ['D'], arr: ['ag'] },
+      { t: 'The moved Agent is spelled as a Saxon genitive. AP and PP modifiers adjoin to nP.' },
+    ],
+    [{ id: 'ag', from: 'tag', to: 'ag', kind: 'move' }]),
+  K.quiz('q2', 'Quick check', [{
+    id: 'c-gen', q: 'What does the strong [gen*] feature on D do?',
+    o: ['It assigns the Theme its θ-role', 'It makes the noun plural', 'It triggers the Agent or a possessor to move to the specifier of DP'], a: 2,
+    yes: 'Right: D agrees with the Agent or possessor, which moves to the specifier of DP.',
+    w: ['Roles come from the UTAH and little n, not from [gen*].', '[gen] is a case feature; number is a different feature.'],
+  }]),
+  K.summary('wrap', [
+    'Noun phrases are DPs: D heads them even when null, and Ds compete for a single position.',
+    'DP mirrors the clause: little n takes an Agent and checks a Theme; [gen*] on D gives the Saxon genitive.',
+    'The nominal hierarchy is D > (Poss) > n > N; modifiers adjoin to nP; languages differ in feature strength.',
+  ]),
+  K.quiz('final', 'Chapter practice', [
+    { id: 'p-this', q: 'Why is *The this man ungrammatical?',
+      o: ['Both words are Ds, and DP has room for only one', 'Man must be plural here', 'D must be null in this position'], a: 0,
+      yes: 'Right: Ds are in complementary distribution because they compete for one slot.',
+      w: ['Number is not the issue: *The the man is bad too.', 'A null D is for nominals with no visible determiner; here two overt Ds clash.'] },
+    { id: 'p-hier', q: 'Which is the nominal Hierarchy of Projections?',
+      o: ['T > (Neg) > (Perf) > v > V', 'D > (Poss) > n > N', 'N > n > (Poss) > D'], a: 1,
+      yes: 'Right: D is the highest head, parallel to T in the clause.',
+      w: ['That is the clausal hierarchy.', 'That runs it backwards: D is on top.'] },
+  ], true),
+  K.finish(),
+];
+
+K.boot(BEATS);
+</script>
+</body>
+</html>
