@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 9 · Core Syntax</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/lesson.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/adger.css">
+</head>
+<body>
+<script src="../assets/lesson.js"></script>
+<script src="../assets/kit.js"></script>
+<script src="../assets/fig.js"></script>
+<script type="application/json" id="chapter">
+{
+ "n": 9,
+ "title": "Wh-movement",
+ "sections": [
+  {
+   "title": "The feature on C",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "A question puts a phrase at the left edge, and the phrase did not start there.",
+     "say": "The moving phrase carries a wh feature, and it is interpretable: it is what makes the clause a question. The complementizer carries an uninterpretable version, which has to be checked. Agree checks the feature, and the EPP requirement on C pulls the phrase into its specifier. So the phrase lands at the left edge because C needs something there, not because the meaning requires that position.",
+     "items": [
+      "The moving phrase carries a <b>wh</b> feature, and it is interpretable: it makes the clause a question.",
+      "The complementizer carries an uninterpretable version that has to be checked.",
+      "Agree checks it, and the EPP requirement on C pulls the phrase into its specifier.",
+      "So the position comes from C, not from the meaning of the question."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "What did she buy?",
+     "alt": "Tree: CP with what in the specifier, did in C, and a trace of did in T",
+     "say": "What did she buy? The wh-phrase moves to the specifier of the complementizer phrase, and did has moved from tense to C, which is why it precedes the subject. The gap inside the verb phrase marks where the phrase came from.",
+     "tree": {
+      "t": "CP",
+      "id": "cp",
+      "kids": [
+       {
+        "id": "what",
+        "t": "DP",
+        "sub": "what"
+       },
+       {
+        "id": "cb",
+        "t": "C′",
+        "kids": [
+         {
+          "id": "did",
+          "t": "C",
+          "sub": "did"
+         },
+         {
+          "id": "tp",
+          "t": "TP",
+          "kids": [
+           {
+            "id": "she",
+            "t": "DP",
+            "sub": "she"
+           },
+           {
+            "id": "tb",
+            "t": "T′",
+            "kids": [
+             {
+              "id": "tdid",
+              "t": "T",
+              "sub": "⟨did⟩",
+              "k": "trace"
+             },
+             {
+              "id": "vp",
+              "t": "vP",
+              "sub": "buy ⟨what⟩"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "The wh-phrase moves to the specifier of the complementizer phrase.",
+       "hl": [
+        "what",
+        "cp"
+       ]
+      },
+      {
+       "t": "Did has moved from tense to C, which is why it precedes the subject.",
+       "hl": [
+        "did",
+        "tdid"
+       ]
+      },
+      {
+       "t": "The gap inside the verb phrase marks where the phrase came from.",
+       "hl": [
+        "vp"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Inversion",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Matrix questions invert, and the same repair shows up as in negation.",
+     "say": "Matrix questions invert: tense raises to C, so the auxiliary precedes the subject. When there is no auxiliary, do-support supplies one, exactly as in negation. So the order is the record of two movements, the phrase to Spec-CP and the head to C.",
+     "items": [
+      "Tense raises to C, so the auxiliary precedes the subject.",
+      "When there is no auxiliary, do-support supplies one: <i>did she buy it?</i>",
+      "That is the same repair as in negation: tense needs a host.",
+      "So the order records two movements, the phrase to Spec-CP and the head to C."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Distance",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Long movement is stepwise, and not every language moves the phrase.",
+     "say": "A wh-phrase can cross more than one clause, but it cannot do that in one step: movement is local, so it stops at each clause boundary on the way. Not every language moves its wh-phrases at all: in Chinese and Japanese they stay put, and the question reading comes from C. English has both patterns in multiple questions, and when two phrases could move, the higher one must.",
+     "items": [
+      "A wh-phrase can cross more than one clause: <i>what did you say she bought?</i>",
+      "It cannot do that in one step: movement is local, so it stops at each clause boundary.",
+      "In Chinese and Japanese the phrase stays put, and the question reading comes from C.",
+      "When two phrases could move, the higher one must: <i>who bought what?</i>, never <i>*what did who buy?</i>"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Summary",
+   "steps": [
+    {
+     "k": "summary",
+     "cap": "Chapter 9 in three lines",
+     "say": "A wh-phrase moves to Spec-CP to check an uninterpretable feature on C. Tense raises to C in matrix questions, with do-support when there is nothing to raise. Long movement is stepwise, some languages leave the phrase in place, and superiority follows from locality.",
+     "items": [
+      "A wh-phrase moves to Spec-CP to check an uninterpretable feature on C.",
+      "Tense raises to C in matrix questions, with do-support when there is nothing to raise.",
+      "Long movement is stepwise, some languages leave the phrase in place, and superiority follows from locality."
+     ]
+    },
+    {
+     "k": "finish",
+     "next": "../ch10/index.html",
+     "say": "That is the end of chapter nine."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="../assets/build.js"></script>
+</body>
+</html>

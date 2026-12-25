@@ -1,0 +1,28 @@
+/* Syntax course: figures and step lists in the phonology course's shape. */
+.fig{margin:0 0 6px}
+.fig-svg{display:block;width:100%;height:auto;max-height:440px;overflow:visible}
+.fig-edge{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;opacity:.55}
+.fig-node rect{fill:#fff;stroke:var(--ink);stroke-width:2}
+.fig-node text{font:700 15px var(--ui);fill:var(--ink)}
+.fig-node .fig-sub{font:600 11px var(--ui);fill:var(--muted)}
+.fig-node.k-cat rect{fill:#1d3f74;stroke:#1d3f74}
+.fig-node.k-cat text{fill:#fff}
+.fig-node.k-cat .fig-sub{fill:#cdd9ee}
+.fig-node.k-trace rect{fill:#fff;stroke:var(--muted);stroke-dasharray:5 4}
+.fig-node.k-trace text{fill:var(--muted)}
+.fig-node.k-trace .fig-sub{fill:var(--muted)}
+.fig-node.hl rect{fill:#f0b429;stroke:#b57d00}
+.fig-node.hl text,.fig-node.hl .fig-sub{fill:#1b1b1b}
+.fig-node.dim{opacity:.25}
+.figlines{list-style:none;margin:10px 0 0;padding:0}
+.figlines li{position:relative;padding:2px 0 2px 22px;color:var(--muted);opacity:0;transition:opacity .25s}
+.figlines li.on{opacity:1}
+.figlines li:before{content:"";position:absolute;left:6px;top:.72em;width:7px;height:7px;border-radius:50%;background:currentColor}
+.figlines li.cur{color:var(--ink);font-weight:600}
+.figctl{display:flex;gap:10px;margin-top:14px}
+.figctl .btn{font-size:15px}
+
+.kick{display:block;font:700 12px var(--ui);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.figlines li{font:400 17px/1.5 var(--serif);padding-left:20px}
+.figlines li.cur{font-weight:400;color:var(--ink)}
+.figlines li:before{width:6px;height:6px;top:.62em}

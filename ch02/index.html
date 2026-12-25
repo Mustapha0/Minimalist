@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 2 · Core Syntax</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/lesson.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/adger.css">
+</head>
+<body>
+<script src="../assets/lesson.js"></script>
+<script src="../assets/kit.js"></script>
+<script src="../assets/fig.js"></script>
+<script type="application/json" id="chapter">
+{
+ "n": 2,
+ "title": "Morphosyntactic Features",
+ "sections": [
+  {
+   "title": "Agreement",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Words are not unanalysed lumps: each carries a bundle of features.",
+     "say": "Words are not unanalysed lumps: each one carries a bundle of features, and those features decide how the word behaves in the syntax. Agreement is the clearest evidence. In English the verb changes with the number of the subject; in Standard Arabic it changes in gender as well.",
+     "items": [
+      "In English the verb changes with the number of the subject: <i>the cat sleeps</i>, <i>the cats sleep</i>.",
+      "In Standard Arabic it changes in gender too: <i>al awlaadu qadim uu</i>, the boys came, against <i>al bint aani qadim ataa</i>, the two girls came.",
+      "Features are what make that dependence stateable: the verb carries number and gender, and so does the noun.",
+      "So features are properties of words that other words can see."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What a feature is",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "A property of a word, visible in three places at once.",
+     "say": "A morphosyntactic feature is a property of a word, and it usually shows up in three places at once: in the morphology, in the meaning, and in the syntax. Cat against cats shows the morphology; a plural noun usually refers to a group; and the choice of verb form shows the syntax.",
+     "items": [
+      "In the <b>morphology</b>: <i>cat</i> against <i>cats</i>.",
+      "In the <b>meaning</b>: a plural usually refers to a group, though not always, since <i>scissors</i> is plural in form.",
+      "In the <b>syntax</b>: the form of the verb depends on it.",
+      "When all three line up, the feature is doing real work; when they do not, the syntax still cares about the form."
+     ]
+    },
+    {
+     "k": "points",
+     "cap": "As few features as the language needs.",
+     "say": "A feature is just a property, but we posit as few as we can get away with. English could be described with two features, singular and plural, but then nothing stops a word from carrying both, and one feature does the same work: its presence means plural, its absence means singular.",
+     "items": [
+      "English could be described with two features, <i>singular</i> and <i>plural</i>.",
+      "But then nothing stops a word from carrying both at once.",
+      "One feature does the same work: present means plural, absent means singular.",
+      "Where a language needs a third value, it needs a second feature. The inventory is a claim about what that language distinguishes."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Features that syntax uses",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Categorical and selectional features are the ones that drive Merge.",
+     "say": "The features that syntax cares about are the categorical ones, because they decide what a word can merge with. Nouns, verbs, adjectives, adpositions, and the functional categories D and T each head their own phrases. Selectional features are the ones that drive Merge: the needs a noun, so it carries an uninterpretable N feature.",
+     "items": [
+      "Nouns, verbs, adjectives, adpositions, and the functional categories D and T each head their own phrases.",
+      "<b>Selectional</b> features drive Merge: <i>the</i> needs a noun, so it carries an uninterpretable N feature.",
+      "An uninterpretable feature must be checked, and once checked it can delete.",
+      "That is what makes a phrase complete: nothing unchecked is left over."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "The book, feature by feature",
+     "alt": "Tree: DP with D the and NP with N book",
+     "say": "Here is the phrase the book, feature by feature. The is a D. It carries an uninterpretable N feature, which means it cannot stand alone: it must find a noun. Book is an N, and its N feature values the one on the. The result is a DP, and the D is the head that gives the whole phrase its category.",
+     "tree": {
+      "t": "DP",
+      "id": "dp",
+      "kids": [
+       {
+        "id": "d",
+        "t": "D",
+        "sub": "the"
+       },
+       {
+        "id": "np",
+        "t": "NP",
+        "kids": [
+         {
+          "id": "n",
+          "t": "N",
+          "sub": "book"
+         }
+        ]
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "The is a D, and it carries an uninterpretable N feature: it cannot stand alone.",
+       "hl": [
+        "d",
+        "dp"
+       ]
+      },
+      {
+       "t": "Book is an N, and its N feature values the one on the.",
+       "hl": [
+        "n",
+        "np"
+       ]
+      },
+      {
+       "t": "The result is a DP, and the D is the head that gives the phrase its category.",
+       "hl": [
+        "dp"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Summary",
+   "steps": [
+    {
+     "k": "summary",
+     "cap": "Chapter 2 in three lines",
+     "say": "A feature is a property of a word, visible in its morphology, its meaning and its syntax. One feature, or two, or a default: the choice is made by what the language has to distinguish. The features that drive syntax are the categorical and selectional ones, and they are what the next chapters build trees out of.",
+     "items": [
+      "A feature is a property of a word, visible in its morphology, its meaning and its syntax.",
+      "One feature, or two, or a default: the choice is made by what the language has to distinguish.",
+      "The features that drive syntax are the categorical and selectional ones."
+     ]
+    },
+    {
+     "k": "finish",
+     "next": "../ch03/index.html",
+     "say": "That is the end of chapter two."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="../assets/build.js"></script>
+</body>
+</html>

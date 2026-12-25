@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 4 · Core Syntax</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/lesson.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/adger.css">
+</head>
+<body>
+<script src="../assets/lesson.js"></script>
+<script src="../assets/kit.js"></script>
+<script src="../assets/fig.js"></script>
+<script type="application/json" id="chapter">
+{
+ "n": 4,
+ "title": "Representing Phrase Structure",
+ "sections": [
+  {
+   "title": "Positions",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Three positions, and what each one is a sister to.",
+     "say": "Merge tells you that two things joined, but not which position each one landed in. This chapter names the positions, and then adds the relation everything later in the book runs on.",
+     "items": [
+      "The first thing a head merges with is its <b>complement</b>: the sister of the lexical item.",
+      "The second is its <b>specifier</b>: the sister of the bar level.",
+      "A third kind, the <b>adjunct</b>, is a sister of a phrase, and it is added by a different operation."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "Jenny poked Jonathan",
+     "alt": "Tree: VP with specifier Jenny, V-bar with V poked and complement Jonathan",
+     "say": "Here is the verb phrase for Jenny poked Jonathan. Poked merges with Jonathan first, so the object is the complement and the verb is the head. Jenny merges next, in the specifier position.",
+     "tree": {
+      "t": "VP",
+      "id": "vp",
+      "kids": [
+       {
+        "id": "spec",
+        "t": "DP",
+        "sub": "Jenny"
+       },
+       {
+        "id": "vb",
+        "t": "V′",
+        "kids": [
+         {
+          "id": "v",
+          "t": "V",
+          "sub": "poked"
+         },
+         {
+          "id": "comp",
+          "t": "DP",
+          "sub": "Jonathan"
+         }
+        ]
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "Poked merges with Jonathan first: the object is the complement, the verb is the head.",
+       "hl": [
+        "v",
+        "comp",
+        "vb"
+       ]
+      },
+      {
+       "t": "Jenny merges next, in the specifier position.",
+       "hl": [
+        "spec",
+        "vp"
+       ]
+      },
+      {
+       "t": "Head, complement, specifier: the whole transitive verb phrase.",
+       "hl": [
+        "vp"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Adjuncts",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "They modify, and they are not selected.",
+     "say": "Adjuncts are the third kind, and they are not arguments: they modify. The test is distribution, and the operation that adds them is not the one that adds complements.",
+     "items": [
+      "An adjunct is a sister of a phrase, so it sits outside complements and specifiers.",
+      "It is not merged by a selectional feature: the operation is <b>Adjoin</b>, and it needs no trigger.",
+      "The phrase is acceptable in the same frames with or without it: <i>burn the letters</i>, <i>burn the letters quickly</i>."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "Kiss Anson quickly",
+     "alt": "Tree: VP adjoined to VP, with an empty agent in the specifier and the adverb quickly outside",
+     "say": "Kiss Anson quickly. The verb phrase is built as before, with an empty agent in the specifier for the imperative. Quickly then adjoins to that phrase, so the phrase is a sister of the adverb.",
+     "tree": {
+      "t": "VP",
+      "id": "vp2",
+      "kids": [
+       {
+        "id": "vpi",
+        "t": "VP",
+        "kids": [
+         {
+          "id": "e",
+          "t": "DP",
+          "sub": "e"
+         },
+         {
+          "id": "vb2",
+          "t": "V′",
+          "kids": [
+           {
+            "id": "v2",
+            "t": "V",
+            "sub": "kiss"
+           },
+           {
+            "id": "o2",
+            "t": "DP",
+            "sub": "Anson"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "adv",
+        "t": "AdvP",
+        "sub": "quickly"
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "The verb phrase is built as before; the empty agent sits in the specifier.",
+       "hl": [
+        "e",
+        "vb2",
+        "vpi"
+       ]
+      },
+      {
+       "t": "Quickly adjoins to that phrase: the adverb is now a sister of a phrase.",
+       "hl": [
+        "adv",
+        "vp2"
+       ]
+      },
+      {
+       "t": "Adjuncts attach on either side, so Quickly kiss Anson is equally good.",
+       "hl": [
+        "adv"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "C-command",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "One relation falls out of the tree for free.",
+     "say": "C-command is the relation that Merge gives you for free. A node c-commands another if the second is the sister of the first, or is contained in that sister.",
+     "items": [
+      "In <i>Jenny poked Jonathan</i>, the subject c-commands the verb and the object.",
+      "The verb c-commands the object; the object c-commands nothing but itself.",
+      "Reflexives need it: <i>Jenny poked herself</i>. Negative polarity items need it too: <i>nobody said anything</i>."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Three arguments",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Give takes three arguments, so the shape has to be layered.",
+     "say": "Three-argument verbs raise the question of shape. Give takes an agent, a theme and a goal, and a flat ternary branching would allow it in one step. But Merge is binary, so the structure has to be layered: the theme in the specifier of the lower phrase, the goal as its complement. The same shell explains causatives, where a higher light verb takes the lower phrase as its complement and adds the causer.",
+     "items": [
+      "<i>Give</i> takes an agent, a theme and a goal.",
+      "A flat ternary node would do it in one step, but Merge is binary.",
+      "So the structure is layered: theme in the specifier of the lower phrase, goal as its complement.",
+      "The same shell explains causatives: a higher light verb takes the lower phrase as complement and adds the causer."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Summary",
+   "steps": [
+    {
+     "k": "summary",
+     "cap": "Chapter 4 in three lines",
+     "say": "Complement, specifier, adjunct: three positions, each defined by what it is a sister to. Adjuncts are added by Adjoin, not by a selectional feature, and they leave the category unchanged. C-command falls out of the tree, and the next chapters use it for binding, agreement and locality.",
+     "items": [
+      "Complement, specifier, adjunct: three positions, each defined by what it is a sister to.",
+      "Adjuncts are added by Adjoin, not by a selectional feature, and they leave the category unchanged.",
+      "C-command falls out of the tree, and the next chapters use it for binding, agreement and locality."
+     ]
+    },
+    {
+     "k": "finish",
+     "next": "../ch05/index.html",
+     "say": "That is the end of chapter four."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="../assets/build.js"></script>
+</body>
+</html>

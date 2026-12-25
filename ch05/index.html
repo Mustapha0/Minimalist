@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 5 · Core Syntax</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/lesson.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/adger.css">
+</head>
+<body>
+<script src="../assets/lesson.js"></script>
+<script src="../assets/kit.js"></script>
+<script src="../assets/fig.js"></script>
+<script type="application/json" id="chapter">
+{
+ "n": 5,
+ "title": "Functional Categories I — TP",
+ "sections": [
+  {
+   "title": "Sentences are headed",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "A sentence is not a subject sitting next to a verb phrase. It has a head of its own, and that head carries tense.",
+     "say": "A sentence is not just a subject sitting next to a verb phrase. It has a head of its own, and that head carries tense. The old picture, subject plus verb phrase, leaves the sentence with no head at all, so its properties would come from nowhere.",
+     "items": [
+      "If <b>T</b> heads the sentence, nothing new is needed: T is a lexical item with its own features.",
+      "Modals are the evidence: <i>may</i>, <i>must</i>, <i>can</i> sit outside the verb phrase.",
+      "<i>What Gilgamesh may do is seek Ishtar</i> shows the modal outside the constituent <i>seek Ishtar</i>.",
+      "Modals are in complementary distribution with each other, and they inflect for tense: the signature of a T head."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "Gilgamesh may seek Ishtar",
+     "alt": "Tree: TP with Gilgamesh in the specifier, T may, and a verb phrase below",
+     "say": "The modal is the head T, and the subject sits in its specifier. Seek raises to the light verb, and the object stays where it is.",
+     "tree": {
+      "t": "TP",
+      "id": "tp",
+      "kids": [
+       {
+        "id": "sub",
+        "t": "DP",
+        "sub": "Gilgamesh"
+       },
+       {
+        "id": "tb",
+        "t": "T′",
+        "kids": [
+         {
+          "id": "may",
+          "t": "T",
+          "sub": "may"
+         },
+         {
+          "id": "vp",
+          "t": "vP",
+          "kids": [
+           {
+            "id": "subb",
+            "t": "DP",
+            "sub": "⟨Gilgamesh⟩"
+           },
+           {
+            "id": "vb",
+            "t": "v′",
+            "kids": [
+             {
+              "id": "seek",
+              "t": "v",
+              "sub": "seek"
+             },
+             {
+              "id": "obj",
+              "t": "DP",
+              "sub": "Ishtar"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "The modal is the head T, and the subject sits in its specifier.",
+       "hl": [
+        "may",
+        "sub",
+        "tb"
+       ]
+      },
+      {
+       "t": "Seek raises to the light verb; the object stays where it is.",
+       "hl": [
+        "seek",
+        "obj"
+       ]
+      },
+      {
+       "t": "The subject starts inside the verb phrase and moves up to Spec-TP later.",
+       "hl": [
+        "subb",
+        "sub"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Agree",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Most sentences have no modal, so tense has to appear on the verb instead.",
+     "say": "Most sentences have no modal, so tense has to show up on the verb instead. Tense on the verbal complex is an uninterpretable feature: it must match the tense on T. The operation is Agree, which checks features under c-command rather than sisterhood. The same relation checks the subject: T has uninterpretable phi-features, and nominative case is checked against T.",
+     "items": [
+      "Tense on the verbal complex is <b>uninterpretable</b>: it must match the tense on T.",
+      "The operation is <b>Agree</b>, and it checks features under c-command, not sisterhood.",
+      "T also has uninterpretable phi-features, which the subject checks.",
+      "The subject's <b>nominative</b> case is checked against T, which is why <i>her</i> cannot be the subject of a finite clause."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Head movement",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "English word order forces the heads to move.",
+     "say": "English word order then forces movement. The verb raises to the light verb, which is why the adverb cannot sit between them. An auxiliary raises further, to T, and negation shows it: sentential negation always follows the first auxiliary. That gives the hierarchy of projections: T above negation, negation above perfect, perfect above progressive, progressive above the verb phrase.",
+     "items": [
+      "The verb raises to the light verb, which is why an adverb attaches outside the verb phrase rather than inside it.",
+      "An auxiliary raises further, to T.",
+      "Sentential negation always follows the first auxiliary: <i>has not been reading</i>, never <i>has been not reading</i>.",
+      "The hierarchy runs <b>T</b>, then negation, perfect, progressive, and the verb phrase."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "Raising across negation",
+     "alt": "Tree: TP with has in T, NegP with not, ProgP with a trace of has",
+     "say": "Gilgamesh has not read the tablets. Has starts on the progressive head, below negation, and raises to T, crossing not and leaving a trace behind.",
+     "tree": {
+      "t": "TP",
+      "id": "tp2",
+      "kids": [
+       {
+        "id": "s2",
+        "t": "DP",
+        "sub": "Gilgamesh"
+       },
+       {
+        "id": "t2",
+        "t": "T′",
+        "kids": [
+         {
+          "id": "has",
+          "t": "T",
+          "sub": "has"
+         },
+         {
+          "id": "negp",
+          "t": "NegP",
+          "kids": [
+           {
+            "id": "not",
+            "t": "Neg",
+            "sub": "not"
+           },
+           {
+            "id": "progp",
+            "t": "ProgP",
+            "kids": [
+             {
+              "id": "hasb",
+              "t": "Prog",
+              "sub": "⟨has⟩",
+              "k": "trace"
+             },
+             {
+              "id": "vpl",
+              "t": "vP",
+              "sub": "read the tablets"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "Has starts on the progressive head, below negation.",
+       "hl": [
+        "hasb",
+        "progp"
+       ]
+      },
+      {
+       "t": "It raises to T, crossing not, and leaves a trace behind.",
+       "hl": [
+        "has",
+        "not"
+       ]
+      },
+      {
+       "t": "So not sits between T and the heads below it, exactly where it appears.",
+       "hl": [
+        "negp",
+        "t2"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Do-support",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Main verbs stay put, so something has to carry the tense.",
+     "say": "Main verbs do not raise in English, so negation cannot follow them. That would predict Gilgamesh not flew the dragon, which is ungrammatical. The repair is do-support: T is a suffix, and if nothing is there to carry it, do is inserted. Do-support also appears in ellipsis and fronting, where no negation is involved, so it is the tense that needs a host.",
+     "items": [
+      "Main verbs do not raise, so negation cannot follow them.",
+      "That predicts <i>*Gilgamesh not flew the dragon</i>, which is ungrammatical.",
+      "T is a suffix: if nothing carries it, <b>do</b> is inserted. <i>Gilgamesh did not fly the dragon.</i>",
+      "It also appears in ellipsis and fronting, so it is the tense that needs a host, not the negation."
+     ]
+    },
+    {
+     "k": "points",
+     "cap": "What differs between languages is feature strength.",
+     "say": "The difference between languages is the strength of these features. In English, auxiliaries raise to T, so their tense feature is strong, and main verbs stay put, so theirs is weak. In French both raise. In Swedish neither raises, so negation precedes everything.",
+     "items": [
+      "<b>English</b>: auxiliaries raise, so their tense is strong; main verbs stay, so theirs is weak.",
+      "<b>French</b>: both raise, so both are strong.",
+      "<b>Swedish</b>: neither raises, so both are weak, and negation precedes everything."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Summary",
+   "steps": [
+    {
+     "k": "summary",
+     "cap": "Chapter 5 in three lines",
+     "say": "Sentences are projections of T, and modals are T heads. Tense and phi-features are checked by Agree, and the subject's case is checked against T. Auxiliaries raise to T across negation; main verbs do not, and do-support fills the gap.",
+     "items": [
+      "Sentences are projections of T, and modals are T heads.",
+      "Tense and phi-features are checked by Agree; the subject checks nominative case against T.",
+      "Auxiliaries raise to T across negation; main verbs do not, and do-support fills the gap."
+     ]
+    },
+    {
+     "k": "finish",
+     "next": "../ch06/index.html",
+     "say": "That is the end of chapter five."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="../assets/build.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 10 · Core Syntax</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/lesson.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/adger.css">
+</head>
+<body>
+<script src="../assets/lesson.js"></script>
+<script src="../assets/kit.js"></script>
+<script src="../assets/fig.js"></script>
+<script type="application/json" id="chapter">
+{
+ "n": 10,
+ "title": "Locality",
+ "sections": [
+  {
+   "title": "Why movement is local",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "A phrase cannot jump from anywhere to anywhere.",
+     "say": "Movement is not free. A phrase cannot jump from anywhere to anywhere: it moves in small steps. If movement is stepwise, the intermediate positions should leave traces, and they do: complementizer agreement in West Flemish, and successive inversion in Irish, both record the phrase passing through each clause boundary.",
+     "items": [
+      "If movement is stepwise, the intermediate positions should leave traces.",
+      "Complementizer agreement shows it: in West Flemish the complementizer agrees with the subject of its own clause.",
+      "Successive inversion shows it too: in Irish every clause boundary records the phrase passing through.",
+      "So a long question is a chain of short moves, each one local."
+     ]
+    },
+    {
+     "k": "points",
+     "cap": "What forces the steps is the feature on C.",
+     "say": "Every declarative C carries an uninterpretable wh feature. Each one has to be checked, so the phrase stops at each clause on its way up. Only the highest copy is pronounced, which is why the sentence sounds like one long jump.",
+     "items": [
+      "Every declarative C carries an uninterpretable wh feature.",
+      "Each one has to be checked, so the phrase stops at each clause on the way up.",
+      "Only the highest copy is pronounced, which is why it sounds like one long jump.",
+      "The chain is the record of every position the phrase passed through."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Islands",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Some structures are closed to movement.",
+     "say": "Some structures are islands: nothing can move out of them. A complex noun phrase is one: the claim that she bought it cannot become what did you hear the claim that she bought. A question is another, so a wh-phrase cannot cross another wh-phrase. Movement is local, and these configurations make the local step impossible.",
+     "items": [
+      "A complex noun phrase is an island: <i>*what did you hear the claim that she bought?</i>",
+      "So is a question, which blocks a wh-phrase crossing another: <i>*what did you wonder who bought?</i>",
+      "Movement is local, and these configurations make the local step impossible.",
+      "Locality is a property of structure, not of length or meaning."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "A complex noun phrase",
+     "alt": "Tree: DP with the, NP with the noun claim and a CP complement containing that and a TP",
+     "say": "The claim that she bought it. The clause is a complement of the noun claim, inside a determiner phrase. A wh-phrase inside that clause would have to move to the specifier of the lower C first, but from there it cannot continue, so the phrase is trapped.",
+     "tree": {
+      "t": "DP",
+      "id": "dp",
+      "kids": [
+       {
+        "id": "the",
+        "t": "D",
+        "sub": "the"
+       },
+       {
+        "id": "np",
+        "t": "NP",
+        "kids": [
+         {
+          "id": "claim",
+          "t": "N",
+          "sub": "claim"
+         },
+         {
+          "id": "cp",
+          "t": "CP",
+          "kids": [
+           {
+            "id": "that",
+            "t": "C",
+            "sub": "that"
+           },
+           {
+            "id": "tp",
+            "t": "TP",
+            "sub": "she bought it"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "The clause is a complement of the noun claim, inside a determiner phrase.",
+       "hl": [
+        "claim",
+        "cp",
+        "np"
+       ]
+      },
+      {
+       "t": "A wh-phrase inside would have to move to the specifier of the lower C first.",
+       "hl": [
+        "that",
+        "tp"
+       ]
+      },
+      {
+       "t": "From there it cannot continue, so the phrase is trapped: the DP is an island.",
+       "hl": [
+        "dp"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "More limits",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Subjects and adjuncts are islands as well.",
+     "say": "Subjects and adjuncts are islands as well. Who did the claim that she saw surprise you is impossible, and adjunct clauses block extraction too: who did she leave because she met. So the positions that allow a phrase to pass are the edges of clauses, not every phrase.",
+     "items": [
+      "Subjects are islands: <i>*who did the claim that she saw surprise you?</i>",
+      "Adjunct clauses block extraction too: <i>*who did she leave because she met?</i>",
+      "The positions a phrase can pass through are the edges of clauses, not every phrase.",
+      "That is the shape of the theory: Merge builds structure, Agree checks features, and movement is local."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Summary",
+   "steps": [
+    {
+     "k": "summary",
+     "cap": "Chapter 10 in three lines",
+     "say": "Movement is local: a long question is a chain of short moves through each C. Every C carries an uninterpretable wh feature, which forces the steps. Complex noun phrases, questions, subjects and adjuncts are islands.",
+     "items": [
+      "Movement is local: a long question is a chain of short moves through each C.",
+      "Every C carries an uninterpretable wh feature, which forces the steps.",
+      "Complex noun phrases, questions, subjects and adjuncts are islands."
+     ]
+    },
+    {
+     "k": "finish",
+     "next": "../index.html",
+     "say": "That is the end of chapter ten, and of the book."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="../assets/build.js"></script>
+</body>
+</html>

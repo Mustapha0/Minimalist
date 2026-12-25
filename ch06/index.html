@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 6 · Core Syntax</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/lesson.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/adger.css">
+</head>
+<body>
+<script src="../assets/lesson.js"></script>
+<script src="../assets/kit.js"></script>
+<script src="../assets/fig.js"></script>
+<script type="application/json" id="chapter">
+{
+ "n": 6,
+ "title": "Subjects and Objects",
+ "sections": [
+  {
+   "title": "Two positions",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "The subject has a base position for its role and a surface position for its case.",
+     "say": "The subject has two positions, not one. It is merged in the specifier of the light verb, which is where its theta-role comes from, and it surfaces to the left of the finite auxiliary, which means it has moved to the specifier of T.",
+     "items": [
+      "The subject merges in the specifier of the light verb: that is where its theta-role comes from.",
+      "It surfaces left of the finite auxiliary, so it has moved to the specifier of T.",
+      "Expletives make the position visible: <i>there has arrived a letter</i> fills the specifier, and the real subject stays low.",
+      "So the two positions are real and independent: one for the role, one for the grammar."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "The subject raises",
+     "alt": "Tree: TP with Cassandra in the specifier, T has, and a trace of the subject inside the verb phrase",
+     "say": "Cassandra has foretold the fall of Troy. The subject is merged low, in the specifier of the light verb, where it is the agent, and then moves up to the specifier of T to check case and satisfy the EPP.",
+     "tree": {
+      "t": "TP",
+      "id": "tp",
+      "kids": [
+       {
+        "id": "sub",
+        "t": "DP",
+        "sub": "Cassandra"
+       },
+       {
+        "id": "tb",
+        "t": "T′",
+        "kids": [
+         {
+          "id": "has",
+          "t": "T",
+          "sub": "has"
+         },
+         {
+          "id": "vp",
+          "t": "vP",
+          "kids": [
+           {
+            "id": "subb",
+            "t": "DP",
+            "sub": "⟨Cassandra⟩",
+            "k": "trace"
+           },
+           {
+            "id": "vb",
+            "t": "v′",
+            "kids": [
+             {
+              "id": "v",
+              "t": "v",
+              "sub": "foretold"
+             },
+             {
+              "id": "obj",
+              "t": "DP",
+              "sub": "the fall"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "The subject merges low, in the specifier of the light verb, where it is the agent.",
+       "hl": [
+        "subb",
+        "vp"
+       ]
+      },
+      {
+       "t": "It moves up to the specifier of T to check case and satisfy the EPP.",
+       "hl": [
+        "sub",
+        "tb"
+       ]
+      },
+      {
+       "t": "The trace marks the position it left behind.",
+       "hl": [
+        "subb"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Case and the EPP",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Case is what drives the move.",
+     "say": "Case is what drives the move. Nominative is checked against finite T, which is why her cannot be the subject of a finite clause. The case feature is uninterpretable on both sides, unlike agreement, where only one side is. T also carries an EPP feature that says its specifier must be filled, and Icelandic dative subjects show the two requirements are separate.",
+     "items": [
+      "Nominative is checked against finite T: <i>she has kissed her</i>, never <i>*her has kissed her</i>.",
+      "The case feature is uninterpretable on both sides, unlike agreement, where only one side is.",
+      "T also carries an <b>EPP</b> feature: its specifier must be filled.",
+      "Icelandic dative subjects show the two requirements are separate: case and position are not the same thing."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Objects",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Objects need the same treatment, with accusative case.",
+     "say": "Objects need the same treatment, with accusative case. The head that values accusative is the light verb, not T. Locality does the rest: the object matches the closest head, so it cannot reach past the light verb to T. English objects stay where they are, so word order is not affected, but the feature checking is the same.",
+     "items": [
+      "The head that values accusative is the light verb, not T: <i>he knows her</i>, never <i>*he knows she</i>.",
+      "Locality does the rest: a phrase matches the closest head, so the object cannot reach T.",
+      "English objects stay in place, so word order does not change.",
+      "The checking is the same as for the subject: an uninterpretable feature, checked and deleted."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Raising to subject",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Some clauses have no subject of their own, so the object moves up.",
+     "say": "An unaccusative takes only a theme, so its light verb has no specifier and no accusative case. Nothing intervenes between T and the theme, so the theme moves to subject position and checks nominative there. Passives work the same way, with the agent left out: Jason was killed, and Jason is the theme that raised.",
+     "items": [
+      "An unaccusative takes only a theme: its light verb has no specifier and no accusative case.",
+      "Nothing intervenes between T and the theme, so the theme moves to subject position: <i>a letter arrived</i>.",
+      "It checks nominative there, which is why the single argument behaves like a subject.",
+      "Passives are the same, with the agent left out: <i>Jason was killed</i>."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "A passive",
+     "alt": "Tree: TP with Jason in the specifier, T was, and traces inside the verb phrase",
+     "say": "Jason was killed. Jason starts as the object of kill, inside the verb phrase. The passive light verb assigns no accusative case and has no agent in its specifier, so Jason raises to the specifier of T and checks nominative. The two traces mark the path.",
+     "tree": {
+      "t": "TP",
+      "id": "tp2",
+      "kids": [
+       {
+        "id": "jas",
+        "t": "DP",
+        "sub": "Jason"
+       },
+       {
+        "id": "t2",
+        "t": "T′",
+        "kids": [
+         {
+          "id": "was",
+          "t": "T",
+          "sub": "was"
+         },
+         {
+          "id": "vp2",
+          "t": "vP",
+          "kids": [
+           {
+            "id": "v2",
+            "t": "v",
+            "sub": "killed"
+           },
+           {
+            "id": "vpx",
+            "t": "VP",
+            "kids": [
+             {
+              "id": "kill",
+              "t": "V",
+              "sub": "⟨killed⟩",
+              "k": "trace"
+             },
+             {
+              "id": "jasb",
+              "t": "DP",
+              "sub": "⟨Jason⟩",
+              "k": "trace"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "Jason starts as the object of kill, inside the verb phrase.",
+       "hl": [
+        "jasb",
+        "vpx"
+       ]
+      },
+      {
+       "t": "The passive light verb assigns no accusative case and has no agent in its specifier.",
+       "hl": [
+        "v2",
+        "vp2"
+       ]
+      },
+      {
+       "t": "So Jason raises to Spec-TP and checks nominative; the traces mark the path.",
+       "hl": [
+        "jas",
+        "kill"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Summary",
+   "steps": [
+    {
+     "k": "summary",
+     "cap": "Chapter 6 in three lines",
+     "say": "The subject has a base position for its role and a surface position for its case. Nominative is checked against finite T, accusative against the light verb, and locality decides which head a phrase can reach. Unaccusatives and passives raise their theme to subject position because nothing blocks it.",
+     "items": [
+      "The subject has a base position for its role and a surface position for its case.",
+      "Nominative is checked against finite T, accusative against the light verb, and locality decides what a phrase can reach.",
+      "Unaccusatives and passives raise their theme because nothing blocks it."
+     ]
+    },
+    {
+     "k": "finish",
+     "next": "../ch07/index.html",
+     "say": "That is the end of chapter six."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="../assets/build.js"></script>
+</body>
+</html>

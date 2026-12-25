@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 7 · Core Syntax</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/lesson.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/adger.css">
+</head>
+<body>
+<script src="../assets/lesson.js"></script>
+<script src="../assets/kit.js"></script>
+<script src="../assets/fig.js"></script>
+<script type="application/json" id="chapter">
+{
+ "n": 7,
+ "title": "Functional Categories II — the DP",
+ "sections": [
+  {
+   "title": "D is the head",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "The noun is not the head of the noun phrase. The determiner is.",
+     "say": "The noun is not the head of the noun phrase: the determiner is. The evidence is complementary distribution. Articles, demonstratives, pronouns, names and quantifiers never stack, and if they occupy one position, that follows without extra rules.",
+     "items": [
+      "Articles, demonstratives, pronouns, names and quantifiers never stack: <i>*the my book</i>, <i>*the these book</i>.",
+      "If they occupy one position, that follows without extra rules.",
+      "So D is a category with a single slot, and those words fill it.",
+      "The noun is the complement of D, not the head of the phrase."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "The king's daughter",
+     "alt": "Tree: DP with a possessor DP in the specifier, D 's, and the noun as complement",
+     "say": "The king's daughter. The possessor sits in the specifier of the determiner phrase, the possessive marker is the head D, and the noun is its complement. So the phrase is a DP all the way up.",
+     "tree": {
+      "t": "DP",
+      "id": "dp",
+      "kids": [
+       {
+        "id": "poss",
+        "t": "DP",
+        "sub": "the king"
+       },
+       {
+        "id": "db",
+        "t": "D′",
+        "kids": [
+         {
+          "id": "s",
+          "t": "D",
+          "sub": "'s"
+         },
+         {
+          "id": "np",
+          "t": "NP",
+          "kids": [
+           {
+            "id": "n",
+            "t": "N",
+            "sub": "daughter"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "The possessor sits in the specifier of the determiner phrase.",
+       "hl": [
+        "poss",
+        "dp"
+       ]
+      },
+      {
+       "t": "The possessive marker is the head D.",
+       "hl": [
+        "s",
+        "db"
+       ]
+      },
+      {
+       "t": "The noun is the complement, so the phrase is a DP all the way up.",
+       "hl": [
+        "n",
+        "np"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What counts as a D",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "A typology of determiners, and the ones you cannot hear.",
+     "say": "That gives a typology of Ds. Some are definite, like the and this; some are indefinite, like a. Pronouns are Ds standing alone, and so are proper names: Gilgamesh is a D with no complement. Quantifiers like every and most are Ds too. Many Ds are silent, which is why bare plurals and the silent subject of infinitives behave like full phrases.",
+     "items": [
+      "Definite: <i>the</i>, <i>this</i>, <i>that</i>. Indefinite: <i>a</i>, <i>some</i>.",
+      "Pronouns are Ds standing alone, and so are proper names: <i>Gilgamesh</i> is a D with no complement.",
+      "Quantifiers like <i>every</i> and <i>most</i> are Ds, which is why they pattern with articles and not with adjectives.",
+      "<b>Null Ds</b>: bare plurals have one, and so does PRO, the silent subject of infinitives."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Roles inside the DP",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Theta-roles are assigned inside the noun phrase too.",
+     "say": "Theta-roles are assigned inside the noun phrase too. A possessor can be an agent or an experiencer, depending on the noun. The city's destruction means the city is destroyed, while the city's picture can mean a picture of the city or a picture owned by it. The role comes from the noun, so the ambiguity is structural, not lexical.",
+     "items": [
+      "A possessor can be an agent or an experiencer, depending on the noun.",
+      "<i>The city's destruction</i>: the city is destroyed. <i>The city's picture</i>: ambiguous.",
+      "The role comes from the noun, so the ambiguity is structural, not lexical.",
+      "A light noun takes the lexical noun as its complement, which is where relational nouns get their second argument: <i>the sister of the king</i>."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Summary",
+   "steps": [
+    {
+     "k": "summary",
+     "cap": "Chapter 7 in three lines",
+     "say": "The determiner heads the noun phrase, and articles, pronouns, names and quantifiers are all Ds. Possessors sit in the specifier of DP, and theta-roles are assigned inside the phrase. Null Ds do the work in bare plurals and infinitives.",
+     "items": [
+      "The determiner heads the noun phrase; articles, pronouns, names and quantifiers are all Ds.",
+      "Possessors sit in the specifier of DP, and theta-roles are assigned inside the phrase.",
+      "Null Ds do the work in bare plurals and infinitives."
+     ]
+    },
+    {
+     "k": "finish",
+     "next": "../ch08/index.html",
+     "say": "That is the end of chapter seven."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="../assets/build.js"></script>
+</body>
+</html>

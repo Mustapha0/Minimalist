@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 3 · Core Syntax</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/lesson.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/adger.css">
+</head>
+<body>
+<script src="../assets/lesson.js"></script>
+<script src="../assets/kit.js"></script>
+<script src="../assets/fig.js"></script>
+<script type="application/json" id="chapter">
+{
+ "n": 3,
+ "title": "Constituency and Theta Roles",
+ "sections": [
+  {
+   "title": "Tests for constituency",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Constituency is a claim about grouping, and it is tested, not assumed.",
+     "say": "Constituency is a claim about grouping, and it is tested, not assumed. Movement is the clearest test: a sequence that can move as a unit is a constituent. Clefting is the same test in another form, and replacement works too.",
+     "items": [
+      "Movement: a sequence that moves as a unit is a constituent. <i>Under the bed is the best place to hide.</i>",
+      "Clefting: <i>It was Julie and Jenny that arrived first</i>.",
+      "Replacement: if one word can stand in for the sequence, the sequence is a unit.",
+      "Each test is an argument, not a definition: what they show is that the words group."
+     ]
+    },
+    {
+     "k": "points",
+     "cap": "When the tests disagree, that is information.",
+     "say": "The tests can disagree, and that is information rather than contradiction. Arrived first cannot be clefted, but it can be replaced by did. So replacement gives a reason to call it a constituent, and the cleft failure gives no evidence either way.",
+     "items": [
+      "<i>Arrived first</i> cannot be clefted: <i>*It's arrived first that Julie and Jenny</i>.",
+      "But it can be replaced: <i>Julie and Jenny did</i>.",
+      "So replacement gives a reason to call it a constituent.",
+      "A test failing is not evidence against: only a positive result counts."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Merge",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "What builds the groupings is one operation.",
+     "say": "What we need is an operation that builds these groupings, and that operation is Merge. Merge joins two syntactic objects into a larger one. Each object has a label, usually its major category feature, and the new object takes the label of one of the two.",
+     "items": [
+      "Merge joins two syntactic objects into a larger one.",
+      "Each object has a label, usually its major category feature.",
+      "The new object takes the label of one of the two: that one is the head.",
+      "Merge joins exactly two objects at a time: binary branching, adopted as a working hypothesis."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "The student of physics",
+     "alt": "Tree: DP with the, NP with student and a PP containing of and physics",
+     "say": "Here is the phrase the student of physics, built by Merge. Physics is a noun, and of merges with it, so we have a PP. Student merges with that PP: the noun is the head and the PP is its complement. The merges last, and D is the head of the whole thing, so the phrase is a DP.",
+     "tree": {
+      "t": "DP",
+      "id": "dp",
+      "kids": [
+       {
+        "id": "d",
+        "t": "D",
+        "sub": "the"
+       },
+       {
+        "id": "np",
+        "t": "NP",
+        "kids": [
+         {
+          "id": "n",
+          "t": "N",
+          "sub": "student"
+         },
+         {
+          "id": "pp",
+          "t": "PP",
+          "kids": [
+           {
+            "id": "p",
+            "t": "P",
+            "sub": "of"
+           },
+           {
+            "id": "dp2",
+            "t": "DP",
+            "kids": [
+             {
+              "id": "n2",
+              "t": "N",
+              "sub": "physics"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "Physics is a noun; of merges with it, and the preposition is the head: a PP.",
+       "hl": [
+        "n2",
+        "p",
+        "pp"
+       ]
+      },
+      {
+       "t": "Student merges with that PP. The noun is the head and the PP is its complement.",
+       "hl": [
+        "n",
+        "pp",
+        "np"
+       ]
+      },
+      {
+       "t": "The merges last, and D is the head of the whole thing, so the phrase is a DP.",
+       "hl": [
+        "d",
+        "dp"
+       ]
+      },
+      {
+       "t": "Grouping is nested: of physics, student of physics, and the whole DP are all constituents.",
+       "hl": [
+        "pp",
+        "np",
+        "dp"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Theta roles",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Constituents are not just shapes: they carry roles.",
+     "say": "Constituents are not just shapes: they carry meaning roles. A theta-role is the part an argument plays in the event: agent, theme, goal, location, experiencer. The theta-criterion says every argument gets exactly one role and every role goes to exactly one argument. Roles are assigned at first Merge, so position in the tree tells you the role.",
+     "items": [
+      "A <b>theta-role</b> is the part an argument plays: agent, theme, goal, location, experiencer.",
+      "The <b>theta-criterion</b>: one role per argument, one argument per role.",
+      "Roles are assigned at first Merge, so position in the tree tells you the role.",
+      "That is the UTAH: the same role always appears in the same structural position."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Summary",
+   "steps": [
+    {
+     "k": "summary",
+     "cap": "Chapter 3 in three lines",
+     "say": "Constituency is tested by movement, clefting and replacement, and where tests disagree, one test failing is not evidence against. Merge builds the groupings, two objects at a time, and the tree records mother, daughter and sister relations. Theta-roles are assigned at first Merge, so structure and meaning line up position by position.",
+     "items": [
+      "Constituency is tested by movement, clefting and replacement; one test failing is not evidence against.",
+      "Merge builds the groupings two at a time, and the tree records mother, daughter and sister relations.",
+      "Theta-roles are assigned at first Merge, so structure and meaning line up position by position."
+     ]
+    },
+    {
+     "k": "finish",
+     "next": "../ch04/index.html",
+     "say": "That is the end of chapter three."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="../assets/build.js"></script>
+</body>
+</html>

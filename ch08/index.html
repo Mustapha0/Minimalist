@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Chapter 8 · Core Syntax</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/lesson.css">
+<link rel="stylesheet" href="../assets/kit.css">
+<link rel="stylesheet" href="../assets/adger.css">
+</head>
+<body>
+<script src="../assets/lesson.js"></script>
+<script src="../assets/kit.js"></script>
+<script src="../assets/fig.js"></script>
+<script type="application/json" id="chapter">
+{
+ "n": 8,
+ "title": "Functional Categories III — CP",
+ "sections": [
+  {
+   "title": "Complementizers",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "One more layer turns a sentence into a clause that can be embedded.",
+     "say": "The complementizer is the head of the clause. That marks a declarative, and if or whether marks an interrogative. They are in complementary distribution, so there is one position for them. C selects the tense phrase beneath it, and a question feature on C is what makes a clause a question rather than a statement.",
+     "items": [
+      "<i>That</i> marks a declarative; <i>if</i> and <i>whether</i> mark an interrogative.",
+      "They never stack, so there is one position for them: <i>*I know that if she left</i>.",
+      "C selects the tense phrase beneath it.",
+      "A question feature on C is what makes a clause a question rather than a statement."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "I know that she left",
+     "alt": "Tree: CP headed by that, with a TP containing she and past",
+     "say": "I know that she left. The complementizer that heads the embedded clause, and she is in the specifier of the tense phrase below it. The tense phrase is the complement of C, so the clause is a CP.",
+     "tree": {
+      "t": "CP",
+      "id": "cp",
+      "kids": [
+       {
+        "id": "that",
+        "t": "C",
+        "sub": "that"
+       },
+       {
+        "id": "tp",
+        "t": "TP",
+        "kids": [
+         {
+          "id": "she",
+          "t": "DP",
+          "sub": "she"
+         },
+         {
+          "id": "tb",
+          "t": "T′",
+          "kids": [
+           {
+            "id": "past",
+            "t": "T",
+            "sub": "past"
+           },
+           {
+            "id": "vp",
+            "t": "vP",
+            "sub": "⟨she⟩ leave"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "The complementizer that heads the embedded clause.",
+       "hl": [
+        "that",
+        "cp"
+       ]
+      },
+      {
+       "t": "She is in the specifier of the tense phrase below it.",
+       "hl": [
+        "she",
+        "tp"
+       ]
+      },
+      {
+       "t": "The tense phrase is the complement of C, so the clause is a CP.",
+       "hl": [
+        "tp",
+        "tb"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Non-finite clauses",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Not every embedded clause has a complementizer.",
+     "say": "Control infinitives have a silent C, a silent subject called PRO, and to as their tense head. PRO gets its meaning from the higher subject, which is why I tried to leave means I did the leaving. ECM clauses have no CP at all: believe her to be smart, where the embedded subject gets accusative from the higher verb.",
+     "items": [
+      "Control infinitives have a silent C, a silent subject called <b>PRO</b>, and <i>to</i> as their tense head.",
+      "PRO takes its meaning from the higher subject: in <i>I tried to leave</i>, I did the leaving.",
+      "ECM clauses have no CP at all: <i>I believe her to be smart</i>.",
+      "There the embedded subject gets accusative from the higher verb, which is why it is <i>her</i> and not <i>she</i>."
+     ]
+    },
+    {
+     "k": "tree",
+     "cap": "I tried to leave",
+     "alt": "Tree: CP with a silent complementizer, PRO in the specifier of TP and to as its head",
+     "say": "I tried to leave. The embedded clause has a silent complementizer, PRO sits in the specifier of the tense phrase, and to is its head. PRO is controlled by the higher subject: the one who tried is the one who left.",
+     "tree": {
+      "t": "CP",
+      "id": "cp2",
+      "kids": [
+       {
+        "id": "nullc",
+        "t": "C",
+        "sub": "∅",
+        "k": "trace"
+       },
+       {
+        "id": "tp2",
+        "t": "TP",
+        "kids": [
+         {
+          "id": "pro",
+          "t": "DP",
+          "sub": "PRO"
+         },
+         {
+          "id": "t2",
+          "t": "T′",
+          "kids": [
+           {
+            "id": "to",
+            "t": "T",
+            "sub": "to"
+           },
+           {
+            "id": "vp2",
+            "t": "vP",
+            "sub": "leave"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "lines": [
+      {
+       "t": "The embedded clause has a silent complementizer.",
+       "hl": [
+        "nullc",
+        "cp2"
+       ]
+      },
+      {
+       "t": "PRO sits in the specifier of the tense phrase, and to is its head.",
+       "hl": [
+        "pro",
+        "to"
+       ]
+      },
+      {
+       "t": "PRO is controlled by the higher subject: the one who tried is the one who left.",
+       "hl": [
+        "pro"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Raising",
+   "steps": [
+    {
+     "k": "points",
+     "cap": "Raising looks like control, but the subject starts downstairs.",
+     "say": "Raising looks like control but is not. Seem takes a clause with no subject of its own. The higher subject starts in the embedded clause and moves up: she seems to be tired. The evidence is the expletive: there seems to be a problem, where there could not have started upstairs.",
+     "items": [
+      "<i>Seem</i> takes a clause with no subject of its own.",
+      "The higher subject starts downstairs and moves up: <i>she seems to be tired</i>.",
+      "The expletive is the proof: <i>there seems to be a problem</i>.",
+      "With control the subject is understood upstairs; with raising it moves from below. That is the difference between the two."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Summary",
+   "steps": [
+    {
+     "k": "summary",
+     "cap": "Chapter 8 in three lines",
+     "say": "C heads the clause: that marks declaratives, if marks interrogatives. Control clauses have a null C, PRO and to; ECM clauses have no CP and an accusative subject. Raising moves a subject out of a clause that has no C of its own.",
+     "items": [
+      "C heads the clause: <i>that</i> marks declaratives, <i>if</i> marks interrogatives.",
+      "Control clauses have a null C, PRO and <i>to</i>; ECM clauses have no CP and an accusative subject.",
+      "Raising moves a subject out of a clause that has no C of its own."
+     ]
+    },
+    {
+     "k": "finish",
+     "next": "../ch09/index.html",
+     "say": "That is the end of chapter eight."
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="../assets/build.js"></script>
+</body>
+</html>
